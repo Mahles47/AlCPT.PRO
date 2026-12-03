@@ -74912,5 +74912,1063 @@ const rawQuestionsData = [
     "difficulty": "Easy",
     "cat": "vocabulary",
     "def": "difficult, hard"
+  },
+  {
+    "n": 4535,
+    "q": "She asked me where _____ the previous night.",
+    "opts": [
+      "had I been",
+      "I was being",
+      "was I",
+      "I had been"
+    ],
+    "correct": 3,
+    "kw": "previous",
+    "logic": "دي قاعدة [Reported questions].. في الـ reported speech السؤال بيرجع ترتيب جملة عادي (subject قبل verb) من غير did أو علامة استفهام، والزمن بيرجع خطوة للخلف: I had been. - انتظر الشرح بالأسفل بالعامية بعد الإجابة!",
+    "category": "Grammar",
+    "difficulty": "Medium",
+    "cat": "grammar"
+  },
+  {
+    "n": 4536,
+    "q": "The manager told the staff _____ late for the meeting again.",
+    "opts": [
+      "to not being",
+      "not to be",
+      "don't be",
+      "not be"
+    ],
+    "correct": 1,
+    "kw": "told",
+    "logic": "دي قاعدة [Reported commands].. بعد told + شخص بنستخدم to + المصدر، والنفي بيبقى not to be. - انتظر الشرح بالأسفل بالعامية بعد الإجابة!",
+    "category": "Grammar",
+    "difficulty": "Medium",
+    "cat": "grammar"
+  },
+  {
+    "n": 4537,
+    "q": "He said that he _____ the report by the following Monday.",
+    "opts": [
+      "would finish",
+      "will finish",
+      "finished",
+      "had finishing"
+    ],
+    "correct": 0,
+    "kw": "following",
+    "logic": "دي قاعدة [Reported speech with will].. في الـ reported speech بعد said في الماضي، will بتتحول لـ would، وكلمة following بتدل إننا بنحكي كلام اتقال قبل كده. - انتظر الشرح بالأسفل بالعامية بعد الإجابة!",
+    "category": "Grammar",
+    "difficulty": "Medium",
+    "cat": "grammar"
+  },
+  {
+    "n": 4538,
+    "q": "'I have never seen such a mess,' she said. She said she _____ such a mess.",
+    "opts": [
+      "has never seen",
+      "never saw",
+      "had never seen",
+      "would never see"
+    ],
+    "correct": 2,
+    "kw": "never",
+    "logic": "دي قاعدة [Present perfect in reported speech].. الـ present perfect بيتحول لـ past perfect لما ننقل الكلام بعد said في الماضي: had never seen. - انتظر الشرح بالأسفل بالعامية بعد الإجابة!",
+    "category": "Grammar",
+    "difficulty": "Hard",
+    "cat": "grammar"
+  },
+  {
+    "n": 4539,
+    "q": "The officer to _____ I gave the report was away.",
+    "opts": [
+      "who",
+      "whom",
+      "which",
+      "whose"
+    ],
+    "correct": 1,
+    "kw": "officer",
+    "logic": "دي قاعدة [Relative pronoun after preposition].. لما حرف الجر (to) يجي قبل الـ relative pronoun وبنتكلم عن شخص، بنستخدم whom مش who. - انتظر الشرح بالأسفل بالعامية بعد الإجابة!",
+    "category": "Grammar",
+    "difficulty": "Hard",
+    "cat": "grammar"
+  },
+  {
+    "n": 4540,
+    "q": "This is the village _____ my grandfather was born.",
+    "opts": [
+      "which",
+      "who",
+      "where",
+      "whose"
+    ],
+    "correct": 2,
+    "kw": "village",
+    "logic": "دي قاعدة [Relative adverb where].. where بتيجي بعد المكان وبتقوم مقام in which: القرية اللي جدي اتولد فيها. - انتظر الشرح بالأسفل بالعامية بعد الإجابة!",
+    "category": "Grammar",
+    "difficulty": "Easy",
+    "cat": "grammar"
+  },
+  {
+    "n": 4541,
+    "q": "Everything _____ he told us turned out to be true.",
+    "opts": [
+      "what",
+      "which",
+      "who",
+      "that"
+    ],
+    "correct": 3,
+    "kw": "Everything",
+    "logic": "دي قاعدة [Relative pronoun after everything].. بعد everything و all و nothing بنستخدم that، ومينفعش what أو which. - انتظر الشرح بالأسفل بالعامية بعد الإجابة!",
+    "category": "Grammar",
+    "difficulty": "Medium",
+    "cat": "grammar"
+  },
+  {
+    "n": 4542,
+    "q": "She is very good _____ solving technical problems.",
+    "opts": [
+      "at",
+      "in",
+      "for",
+      "on"
+    ],
+    "correct": 0,
+    "kw": "good",
+    "logic": "دي قاعدة [Adjective + preposition].. good دايماً بتتبع بـ at لما نتكلم عن مهارة: good at. - انتظر الشرح بالأسفل بالعامية بعد الإجابة!",
+    "category": "Grammar",
+    "difficulty": "Easy",
+    "cat": "grammar"
+  },
+  {
+    "n": 4543,
+    "q": "The new rules are different _____ the old ones.",
+    "opts": [
+      "with",
+      "from",
+      "of",
+      "by"
+    ],
+    "correct": 1,
+    "kw": "different",
+    "logic": "دي قاعدة [Adjective + preposition].. different بتتبع بـ from: different from. - انتظر الشرح بالأسفل بالعامية بعد الإجابة!",
+    "category": "Grammar",
+    "difficulty": "Easy",
+    "cat": "grammar"
+  },
+  {
+    "n": 4544,
+    "q": "He was accused _____ stealing the equipment.",
+    "opts": [
+      "of",
+      "for",
+      "with",
+      "about"
+    ],
+    "correct": 0,
+    "kw": "accused",
+    "logic": "دي قاعدة [Verb + preposition].. accuse بتتبع بـ of: accused of stealing. وبعد of الفعل بياخد ing. - انتظر الشرح بالأسفل بالعامية بعد الإجابة!",
+    "category": "Grammar",
+    "difficulty": "Medium",
+    "cat": "grammar"
+  },
+  {
+    "n": 4545,
+    "q": "The documents _____ yet.",
+    "opts": [
+      "haven't signed",
+      "didn't be signed",
+      "aren't signing",
+      "haven't been signed"
+    ],
+    "correct": 3,
+    "kw": "yet",
+    "logic": "دي قاعدة [Passive present perfect].. المستندات هي اللي بتتوقّع عليها، فالجملة مبني للمجهول: have/has + been + past participle، والنفي haven't been signed. - انتظر الشرح بالأسفل بالعامية بعد الإجابة!",
+    "category": "Grammar",
+    "difficulty": "Medium",
+    "cat": "grammar"
+  },
+  {
+    "n": 4546,
+    "q": "The suspect is believed _____ the country last week.",
+    "opts": [
+      "to leave",
+      "having left",
+      "to have left",
+      "to be left"
+    ],
+    "correct": 2,
+    "kw": "believed",
+    "logic": "دي قاعدة [Passive of believe with perfect infinitive].. is believed + to have + past participle بنستخدمها لحاجة حصلت في الماضي: to have left. - انتظر الشرح بالأسفل بالعامية بعد الإجابة!",
+    "category": "Grammar",
+    "difficulty": "Hard",
+    "cat": "grammar"
+  },
+  {
+    "n": 4547,
+    "q": "While the building was being repaired, the staff _____ to another office.",
+    "opts": [
+      "moved",
+      "have moved",
+      "were moving",
+      "were moved"
+    ],
+    "correct": 3,
+    "kw": "repaired",
+    "logic": "دي قاعدة [Past passive].. الموظفين اتنقلوا (حد نقلهم)، فبنستخدم الماضي المبني للمجهول: were moved. - انتظر الشرح بالأسفل بالعامية بعد الإجابة!",
+    "category": "Grammar",
+    "difficulty": "Medium",
+    "cat": "grammar"
+  },
+  {
+    "n": 4548,
+    "q": "Hardly _____ the building when the alarm went off.",
+    "opts": [
+      "he had entered",
+      "he entered",
+      "had he entered",
+      "did he entered"
+    ],
+    "correct": 2,
+    "kw": "Hardly",
+    "logic": "دي قاعدة [Inversion after hardly].. لما الجملة تبدأ بـ Hardly بنقلب الفاعل والمساعد: had he entered، وبعدين when. - انتظر الشرح بالأسفل بالعامية بعد الإجابة!",
+    "category": "Grammar",
+    "difficulty": "Hard",
+    "cat": "grammar"
+  },
+  {
+    "n": 4549,
+    "q": "Not only _____ late, but he also forgot the documents.",
+    "opts": [
+      "did he arrive",
+      "he arrived",
+      "arrived he",
+      "he did arrive"
+    ],
+    "correct": 0,
+    "kw": "Not only",
+    "logic": "دي قاعدة [Inversion after not only].. لما الجملة تبدأ بـ Not only بنستخدم ترتيب السؤال: did he arrive. - انتظر الشرح بالأسفل بالعامية بعد الإجابة!",
+    "category": "Grammar",
+    "difficulty": "Hard",
+    "cat": "grammar"
+  },
+  {
+    "n": 4550,
+    "q": "The army base has a strict rule about visitors. Every guest must register at the main gate and wear a badge at all times. Anyone found inside without a badge will be escorted out. According to the paragraph, visitors must ____.",
+    "opts": [
+      "leave their badges at the gate",
+      "wear a badge while inside",
+      "bring their own escorts",
+      "avoid the main gate"
+    ],
+    "correct": 1,
+    "kw": "register",
+    "logic": "النص بيقول كل زائر لازم يسجل عند البوابة ويلبس البادج طول الوقت.",
+    "category": "Reading Comprehension",
+    "difficulty": "Medium",
+    "cat": "vocabulary",
+    "def": "to put your name on an official list"
+  },
+  {
+    "n": 4551,
+    "q": "Dr. Hassan has worked at the clinic for twenty years. Although he could earn more at a private hospital, he prefers to stay because he enjoys helping patients in the community. What does the paragraph say about Dr. Hassan?",
+    "opts": [
+      "He plans to move to a private hospital",
+      "He earns more than other doctors",
+      "He stays at the clinic for reasons other than money",
+      "He recently started at the clinic"
+    ],
+    "correct": 2,
+    "kw": "prefers",
+    "logic": "النص بيقول إنه يقدر يكسب أكتر في مستشفى خاص بس بيفضل يفضل عشان بيحب يساعد المرضى، يعني السبب مش الفلوس.",
+    "category": "Reading Comprehension",
+    "difficulty": "Medium",
+    "cat": "vocabulary",
+    "def": "likes one thing more than another"
+  },
+  {
+    "n": 4552,
+    "q": "Heavy rain forced the organizers to postpone the match until Sunday. Fans who bought tickets can use them on the new date or ask for a refund. The paragraph mainly explains ____.",
+    "opts": [
+      "what fans can do after the delay",
+      "why the match was cancelled forever",
+      "how tickets are sold",
+      "who won the match"
+    ],
+    "correct": 0,
+    "kw": "postpone",
+    "logic": "المباراة اتأجلت، والنص بيشرح للجمهور يعمل إيه: يستخدم التذكرة في الميعاد الجديد أو يسترد فلوسه.",
+    "category": "Reading Comprehension",
+    "difficulty": "Easy",
+    "cat": "vocabulary",
+    "def": "to move to a later time"
+  },
+  {
+    "n": 4553,
+    "q": "After months of arguments, the two departments finally decided to _____ the hatchet.",
+    "opts": [
+      "lose",
+      "bury",
+      "hide",
+      "drop"
+    ],
+    "correct": 1,
+    "kw": "hatchet",
+    "logic": "تعبير bury the hatchet معناه يصالحوا بعض وينهوا الخلاف.",
+    "category": "Idioms",
+    "difficulty": "Hard",
+    "cat": "vocabulary",
+    "def": "to stop fighting and make peace"
+  },
+  {
+    "n": 4554,
+    "q": "The soldier's demeanor stayed calm during the whole crisis.",
+    "opts": [
+      "salary",
+      "uniform",
+      "rank",
+      "behavior"
+    ],
+    "correct": 3,
+    "kw": "demeanor",
+    "logic": "كلمة demeanor معناها طريقة تصرف الشخص وسلوكه، وأقرب كلمة ليها behavior.",
+    "category": "Vocabulary",
+    "difficulty": "Hard",
+    "cat": "synonyms",
+    "def": "the way a person behaves"
+  },
+  {
+    "n": 4555,
+    "q": "She told me that she _____ me the next day.",
+    "opts": [
+      "will call",
+      "calls",
+      "would call",
+      "has called"
+    ],
+    "correct": 2,
+    "kw": "next day",
+    "logic": "دي قاعدة [Reported speech with future].. في الـ reported speech بعد told في الماضي، will بتتحول لـ would: would call. - انتظر الشرح بالأسفل بالعامية بعد الإجابة!",
+    "category": "Grammar",
+    "difficulty": "Medium",
+    "cat": "grammar"
+  },
+  {
+    "n": 4556,
+    "q": "He wondered if anyone _____ the noise.",
+    "opts": [
+      "has heard",
+      "hears",
+      "was hearing",
+      "had heard"
+    ],
+    "correct": 3,
+    "kw": "wondered",
+    "logic": "دي قاعدة [Reported yes/no questions].. wondered if بتنقل سؤال، والسؤال كان عن حاجة حصلت قبل كده، فالزمن بيرجع خطوة: had heard. - انتظر الشرح بالأسفل بالعامية بعد الإجابة!",
+    "category": "Grammar",
+    "difficulty": "Hard",
+    "cat": "grammar"
+  },
+  {
+    "n": 4557,
+    "q": "The report, _____ was written by the captain, is on my desk.",
+    "opts": [
+      "which",
+      "that",
+      "what",
+      "who"
+    ],
+    "correct": 0,
+    "kw": "report",
+    "logic": "دي قاعدة [Non-defining relative clause].. لما الجملة الفرعية بين فواصل (non-defining) مينفعش نستخدم that، بنستخدم which للأشياء. - انتظر الشرح بالأسفل بالعامية بعد الإجابة!",
+    "category": "Grammar",
+    "difficulty": "Hard",
+    "cat": "grammar"
+  },
+  {
+    "n": 4558,
+    "q": "She is the woman _____ car was stolen yesterday.",
+    "opts": [
+      "who",
+      "whose",
+      "which",
+      "whom"
+    ],
+    "correct": 1,
+    "kw": "car",
+    "logic": "دي قاعدة [Relative pronoun whose].. whose بتدل على الملكية: العربية بتاعتها. بعدها اسم على طول. - انتظر الشرح بالأسفل بالعامية بعد الإجابة!",
+    "category": "Grammar",
+    "difficulty": "Easy",
+    "cat": "grammar"
+  },
+  {
+    "n": 4559,
+    "q": "Is this the book _____ you were talking about?",
+    "opts": [
+      "what",
+      "that",
+      "who",
+      "whose"
+    ],
+    "correct": 1,
+    "kw": "talking",
+    "logic": "دي قاعدة [Defining relative clause].. بعد اسم شيء (the book) في جملة تعريف بنستخدم that أو which، ومينفعش what. - انتظر الشرح بالأسفل بالعامية بعد الإجابة!",
+    "category": "Grammar",
+    "difficulty": "Medium",
+    "cat": "grammar"
+  },
+  {
+    "n": 4560,
+    "q": "I am looking forward _____ hearing from you.",
+    "opts": [
+      "for",
+      "at",
+      "on",
+      "to"
+    ],
+    "correct": 3,
+    "kw": "forward",
+    "logic": "دي قاعدة [Look forward to + ing].. look forward to بتتبع بـ to (حرف جر) وبعدها ing: hearing. - انتظر الشرح بالأسفل بالعامية بعد الإجابة!",
+    "category": "Grammar",
+    "difficulty": "Medium",
+    "cat": "grammar"
+  },
+  {
+    "n": 4561,
+    "q": "She apologized _____ the delay.",
+    "opts": [
+      "of",
+      "at",
+      "for",
+      "on"
+    ],
+    "correct": 2,
+    "kw": "apologized",
+    "logic": "دي قاعدة [Verb + preposition].. apologize for something: بنعتذر عن حاجة بـ for. - انتظر الشرح بالأسفل بالعامية بعد الإجابة!",
+    "category": "Grammar",
+    "difficulty": "Medium",
+    "cat": "grammar"
+  },
+  {
+    "n": 4562,
+    "q": "We arrived _____ the airport an hour early.",
+    "opts": [
+      "at",
+      "to",
+      "in",
+      "on"
+    ],
+    "correct": 0,
+    "kw": "arrived",
+    "logic": "دي قاعدة [Arrive at].. arrive at بتتقال مع مكان معين زي المطار أو المحطة، وarrive in مع المدن. - انتظر الشرح بالأسفل بالعامية بعد الإجابة!",
+    "category": "Grammar",
+    "difficulty": "Easy",
+    "cat": "grammar"
+  },
+  {
+    "n": 4563,
+    "q": "He is responsible _____ training the new recruits.",
+    "opts": [
+      "of",
+      "to",
+      "at",
+      "for"
+    ],
+    "correct": 3,
+    "kw": "responsible",
+    "logic": "دي قاعدة [Adjective + preposition].. responsible for: مسؤول عن، وبعدها ing. - انتظر الشرح بالأسفل بالعامية بعد الإجابة!",
+    "category": "Grammar",
+    "difficulty": "Medium",
+    "cat": "grammar"
+  },
+  {
+    "n": 4564,
+    "q": "The prisoners _____ by the guards every night.",
+    "opts": [
+      "are checked",
+      "check",
+      "are checking",
+      "have checking"
+    ],
+    "correct": 0,
+    "kw": "every night",
+    "logic": "دي قاعدة [Present simple passive].. المسجونين بيتعمل لهم check (مبني للمجهول)، والعادة بتتعبر عنها بـ am/is/are + past participle: are checked. - انتظر الشرح بالأسفل بالعامية بعد الإجابة!",
+    "category": "Grammar",
+    "difficulty": "Easy",
+    "cat": "grammar"
+  },
+  {
+    "n": 4565,
+    "q": "I don't like _____ in front of everyone.",
+    "opts": [
+      "criticizing",
+      "to criticize",
+      "being criticized",
+      "be criticized"
+    ],
+    "correct": 2,
+    "kw": "front",
+    "logic": "دي قاعدة [Passive gerund].. بعد like بنستخدم ing، وأنا اللي بتنتقد (مبني للمجهول)، فبنستخدم being + past participle: being criticized. - انتظر الشرح بالأسفل بالعامية بعد الإجابة!",
+    "category": "Grammar",
+    "difficulty": "Hard",
+    "cat": "grammar"
+  },
+  {
+    "n": 4566,
+    "q": "The order _____ to the wrong address, so it arrived late.",
+    "opts": [
+      "sent",
+      "was sent",
+      "was sending",
+      "has sent"
+    ],
+    "correct": 1,
+    "kw": "order",
+    "logic": "دي قاعدة [Past simple passive].. الأوردر اتبعت (حد بعته)، والحدث في الماضي: was + past participle. - انتظر الشرح بالأسفل بالعامية بعد الإجابة!",
+    "category": "Grammar",
+    "difficulty": "Medium",
+    "cat": "grammar"
+  },
+  {
+    "n": 4567,
+    "q": "The form must _____ before Friday.",
+    "opts": [
+      "submit",
+      "be submitted",
+      "be submitting",
+      "been submitted"
+    ],
+    "correct": 1,
+    "kw": "form",
+    "logic": "دي قاعدة [Passive with modals].. بعد must في المبني للمجهول: be + past participle: be submitted. - انتظر الشرح بالأسفل بالعامية بعد الإجابة!",
+    "category": "Grammar",
+    "difficulty": "Medium",
+    "cat": "grammar"
+  },
+  {
+    "n": 4568,
+    "q": "If I _____ you, I would report the problem immediately.",
+    "opts": [
+      "am",
+      "was being",
+      "were",
+      "would be"
+    ],
+    "correct": 2,
+    "kw": "immediately",
+    "logic": "دي قاعدة [Second conditional].. في If I were you بنستخدم were مع كل الضمائر في النصيحة (second conditional). - انتظر الشرح بالأسفل بالعامية بعد الإجابة!",
+    "category": "Grammar",
+    "difficulty": "Medium",
+    "cat": "grammar"
+  },
+  {
+    "n": 4569,
+    "q": "Had I known about the delay, I _____ earlier.",
+    "opts": [
+      "would have left",
+      "will leave",
+      "would leave",
+      "had left"
+    ],
+    "correct": 0,
+    "kw": "delay",
+    "logic": "دي قاعدة [Third conditional inversion].. Had I known هي If I had known مقلوبة، والنتيجة third conditional: would have + past participle. - انتظر الشرح بالأسفل بالعامية بعد الإجابة!",
+    "category": "Grammar",
+    "difficulty": "Hard",
+    "cat": "grammar"
+  },
+  {
+    "n": 4570,
+    "q": "Soldiers must clean their weapons after every training session. Dirty weapons can jam and become dangerous. For this reason, the unit inspects each weapon every Friday. Why does the unit inspect the weapons?",
+    "opts": [
+      "to count how many weapons there are",
+      "to punish careless soldiers",
+      "to replace old weapons",
+      "to make sure they are clean and safe"
+    ],
+    "correct": 3,
+    "kw": "inspects",
+    "logic": "السلاح الوسخ ممكن يعلق وبيبقى خطر، فالوحدة بتفحصه كل جمعة عشان تتأكد إنه نضيف وآمن.",
+    "category": "Reading Comprehension",
+    "difficulty": "Medium",
+    "cat": "vocabulary",
+    "def": "looks carefully to check"
+  },
+  {
+    "n": 4571,
+    "q": "Sara usually walks to work, but this morning it was raining, so she took a taxi. The ride was slow because of heavy traffic, and she arrived ten minutes late. Why was Sara late?",
+    "opts": [
+      "She forgot her umbrella",
+      "Traffic made the taxi slow",
+      "She walked slowly in the rain",
+      "The taxi was broken"
+    ],
+    "correct": 1,
+    "kw": "traffic",
+    "logic": "النص بيقول الطريق كان زحمة فالتاكسي مشي بطيء ووصلت متأخرة.",
+    "category": "Reading Comprehension",
+    "difficulty": "Easy",
+    "cat": "vocabulary",
+    "def": "vehicles moving on a road"
+  },
+  {
+    "n": 4572,
+    "q": "The library will close early on Thursday for staff training. It will reopen at normal hours on Friday morning. Students who need books for the weekend should borrow them before Thursday afternoon. What should students do if they need books for the weekend?",
+    "opts": [
+      "Wait until Friday evening",
+      "Visit the library on Saturday",
+      "Ask the staff for training",
+      "Borrow them before Thursday afternoon"
+    ],
+    "correct": 3,
+    "kw": "borrow",
+    "logic": "المكتبة هتقفل بدري الخميس، فاللي محتاج كتب للويك إند يستعيرها قبل عصر الخميس.",
+    "category": "Reading Comprehension",
+    "difficulty": "Easy",
+    "cat": "vocabulary",
+    "def": "to take something and give it back later"
+  },
+  {
+    "n": 4573,
+    "q": "Farmers in the region depend on the river for water. During the dry season the river level drops, and many farms struggle to grow crops. This year, the government built a small dam to store water. The dam was built to ____.",
+    "opts": [
+      "stop floods in the city",
+      "produce electricity",
+      "help farmers during dry months",
+      "attract tourists"
+    ],
+    "correct": 2,
+    "kw": "dam",
+    "logic": "السد اتبنى عشان يخزّن مياه تساعد الفلاحين وقت الجفاف.",
+    "category": "Reading Comprehension",
+    "difficulty": "Medium",
+    "cat": "vocabulary",
+    "def": "a wall built across a river to hold back water"
+  },
+  {
+    "n": 4574,
+    "q": "Captain Adel was proud of his unit. They had won the shooting contest three years in a row. He praised every soldier, but he reminded them that winning a fourth time would require more practice, not just confidence. What did the captain tell his soldiers?",
+    "opts": [
+      "They must practice more to win again",
+      "They should stop competing",
+      "Confidence alone is enough",
+      "They already won four times"
+    ],
+    "correct": 0,
+    "kw": "practice",
+    "logic": "القائد فكّرهم إن الفوز مرة رابعة محتاج تدريب أكتر مش ثقة بس.",
+    "category": "Reading Comprehension",
+    "difficulty": "Medium",
+    "cat": "vocabulary",
+    "def": "doing something again and again to get better"
+  },
+  {
+    "n": 4575,
+    "q": "A new coffee shop opened near the station last week. Although its prices are higher than other shops, it is always crowded because of its fast service and friendly staff. According to the paragraph, why is the coffee shop crowded?",
+    "opts": [
+      "Its prices are the lowest",
+      "It is the only shop nearby",
+      "It opened a month ago",
+      "It offers quick service and friendly staff"
+    ],
+    "correct": 3,
+    "kw": "crowded",
+    "logic": "رغم إن أسعاره أعلى، زحمة بسبب سرعة الخدمة وود الموظفين.",
+    "category": "Reading Comprehension",
+    "difficulty": "Easy",
+    "cat": "vocabulary",
+    "def": "full of people"
+  },
+  {
+    "n": 4576,
+    "q": "Many people believe that drinking cold water during exercise is harmful. However, doctors say that staying hydrated is more important than the temperature of the water. They advise drinking regularly, even if you do not feel thirsty. The doctors' main advice is to ____.",
+    "opts": [
+      "drink water regularly",
+      "avoid cold water",
+      "stop exercising when thirsty",
+      "drink only when thirsty"
+    ],
+    "correct": 0,
+    "kw": "hydrated",
+    "logic": "الدكاترة بينصحوا تشرب مياه بانتظام حتى لو مش عطشان.",
+    "category": "Reading Comprehension",
+    "difficulty": "Hard",
+    "cat": "vocabulary",
+    "def": "having enough water in the body"
+  },
+  {
+    "n": 4577,
+    "q": "I'm sorry I can't join you; I'm snowed _____ with work this week.",
+    "opts": [
+      "over",
+      "under",
+      "in",
+      "down"
+    ],
+    "correct": 1,
+    "kw": "snowed",
+    "logic": "تعبير snowed under معناه غرقان في الشغل ومعاك حاجات كتير.",
+    "category": "Idioms",
+    "difficulty": "Hard",
+    "cat": "vocabulary",
+    "def": "to have too much to do"
+  },
+  {
+    "n": 4578,
+    "q": "He decided to _____ the bullet and tell the truth.",
+    "opts": [
+      "chew",
+      "take",
+      "bite",
+      "swallow"
+    ],
+    "correct": 2,
+    "kw": "bullet",
+    "logic": "تعبير bite the bullet معناه يتحمل حاجة صعبة بشجاعة.",
+    "category": "Idioms",
+    "difficulty": "Hard",
+    "cat": "vocabulary",
+    "def": "to face something unpleasant bravely"
+  },
+  {
+    "n": 4579,
+    "q": "The news about the promotion was a bolt from the _____.",
+    "opts": [
+      "sky",
+      "cloud",
+      "light",
+      "blue"
+    ],
+    "correct": 3,
+    "kw": "bolt",
+    "logic": "تعبير a bolt from the blue معناه مفاجأة تامة من غير مقدمات.",
+    "category": "Idioms",
+    "difficulty": "Hard",
+    "cat": "vocabulary",
+    "def": "a complete surprise"
+  },
+  {
+    "n": 4580,
+    "q": "She was on cloud _____ after passing the exam.",
+    "opts": [
+      "seven",
+      "nine",
+      "ten",
+      "five"
+    ],
+    "correct": 1,
+    "kw": "cloud",
+    "logic": "تعبير on cloud nine معناه فرحان جداً.",
+    "category": "Idioms",
+    "difficulty": "Hard",
+    "cat": "vocabulary",
+    "def": "extremely happy"
+  },
+  {
+    "n": 4581,
+    "q": "We need to think outside the _____ to solve this problem.",
+    "opts": [
+      "room",
+      "frame",
+      "box",
+      "line"
+    ],
+    "correct": 2,
+    "kw": "outside",
+    "logic": "تعبير think outside the box معناه فكّر بطريقة جديدة مختلفة.",
+    "category": "Idioms",
+    "difficulty": "Hard",
+    "cat": "vocabulary",
+    "def": "to think in a new and creative way"
+  },
+  {
+    "n": 4582,
+    "q": "The two brothers are like two peas in a _____.",
+    "opts": [
+      "pod",
+      "bag",
+      "box",
+      "pot"
+    ],
+    "correct": 0,
+    "kw": "peas",
+    "logic": "تعبير like two peas in a pod معناه شبه بعض جداً.",
+    "category": "Idioms",
+    "difficulty": "Hard",
+    "cat": "vocabulary",
+    "def": "very similar to each other"
+  },
+  {
+    "n": 4583,
+    "q": "He spilled the _____ about the surprise party.",
+    "opts": [
+      "milk",
+      "tea",
+      "juice",
+      "beans"
+    ],
+    "correct": 3,
+    "kw": "spilled",
+    "logic": "تعبير spill the beans معناه كشف السر.",
+    "category": "Idioms",
+    "difficulty": "Hard",
+    "cat": "vocabulary",
+    "def": "to reveal a secret"
+  },
+  {
+    "n": 4584,
+    "q": "Let's call it a _____; we have worked enough for today.",
+    "opts": [
+      "night",
+      "job",
+      "day",
+      "game"
+    ],
+    "correct": 2,
+    "kw": "call",
+    "logic": "تعبير call it a day معناه نكتفي كده ونوقف شغل النهارده.",
+    "category": "Idioms",
+    "difficulty": "Hard",
+    "cat": "vocabulary",
+    "def": "to stop working for the day"
+  },
+  {
+    "n": 4585,
+    "q": "I'm feeling under the _____ today, so I will stay home.",
+    "opts": [
+      "weather",
+      "rain",
+      "sky",
+      "cloud"
+    ],
+    "correct": 0,
+    "kw": "feeling",
+    "logic": "تعبير under the weather معناه تعبان شوية ومش في أحسن حالاتك.",
+    "category": "Idioms",
+    "difficulty": "Hard",
+    "cat": "vocabulary",
+    "def": "slightly ill"
+  },
+  {
+    "n": 4586,
+    "q": "That joke really broke the _____ at the start of the meeting.",
+    "opts": [
+      "glass",
+      "ice",
+      "wall",
+      "door"
+    ],
+    "correct": 1,
+    "kw": "joke",
+    "logic": "تعبير break the ice معناه يكسر الحاجز ويخلي الناس مرتاحة.",
+    "category": "Idioms",
+    "difficulty": "Hard",
+    "cat": "vocabulary",
+    "def": "to make people feel relaxed"
+  },
+  {
+    "n": 4587,
+    "q": "The commander made a candid remark about the plan.",
+    "opts": [
+      "secret",
+      "honest",
+      "rude",
+      "short"
+    ],
+    "correct": 1,
+    "kw": "candid",
+    "logic": "كلمة candid معناها صريح وصادق، وأقرب كلمة ليها honest.",
+    "category": "Vocabulary",
+    "difficulty": "Hard",
+    "cat": "synonyms",
+    "def": "honest and direct"
+  },
+  {
+    "n": 4588,
+    "q": "The mission was fraught with danger.",
+    "opts": [
+      "free from",
+      "unaware of",
+      "tired of",
+      "full of"
+    ],
+    "correct": 3,
+    "kw": "fraught",
+    "logic": "fraught with معناها مليانة بحاجة وحشة، يعني full of danger.",
+    "category": "Vocabulary",
+    "difficulty": "Hard",
+    "cat": "synonyms",
+    "def": "filled with something bad"
+  },
+  {
+    "n": 4589,
+    "q": "He was reluctant to share his plans.",
+    "opts": [
+      "unwilling",
+      "eager",
+      "ready",
+      "able"
+    ],
+    "correct": 0,
+    "kw": "reluctant",
+    "logic": "كلمة reluctant معناها مش متحمس ومتردد، يعني unwilling.",
+    "category": "Vocabulary",
+    "difficulty": "Hard",
+    "cat": "synonyms",
+    "def": "not wanting to do something"
+  },
+  {
+    "n": 4590,
+    "q": "The company will curtail its spending next year.",
+    "opts": [
+      "increase",
+      "approve",
+      "reduce",
+      "explain"
+    ],
+    "correct": 2,
+    "kw": "curtail",
+    "logic": "كلمة curtail معناها يقلل أو يقصّر، وأقرب كلمة ليها reduce.",
+    "category": "Vocabulary",
+    "difficulty": "Hard",
+    "cat": "synonyms",
+    "def": "to cut short or reduce"
+  },
+  {
+    "n": 4591,
+    "q": "She gave a succinct summary of the meeting.",
+    "opts": [
+      "long",
+      "brief",
+      "angry",
+      "careless"
+    ],
+    "correct": 1,
+    "kw": "succinct",
+    "logic": "كلمة succinct معناها مختصر وواضح، يعني brief.",
+    "category": "Vocabulary",
+    "difficulty": "Hard",
+    "cat": "synonyms",
+    "def": "short and clear"
+  },
+  {
+    "n": 4592,
+    "q": "The two leaders reached a tentative agreement.",
+    "opts": [
+      "permanent",
+      "secret",
+      "written",
+      "not final"
+    ],
+    "correct": 3,
+    "kw": "tentative",
+    "logic": "كلمة tentative معناها مؤقت ومش نهائي، يعني not final.",
+    "category": "Vocabulary",
+    "difficulty": "Hard",
+    "cat": "synonyms",
+    "def": "not certain or final"
+  },
+  {
+    "n": 4593,
+    "q": "The new rule is meant to deter crime.",
+    "opts": [
+      "encourage",
+      "report",
+      "discourage",
+      "record"
+    ],
+    "correct": 2,
+    "kw": "deter",
+    "logic": "كلمة deter معناها يردع ويثني عن حاجة، يعني discourage.",
+    "category": "Vocabulary",
+    "difficulty": "Hard",
+    "cat": "synonyms",
+    "def": "to make someone not want to do something"
+  },
+  {
+    "n": 4594,
+    "q": "The old bridge is in a precarious condition.",
+    "opts": [
+      "unsafe",
+      "modern",
+      "clean",
+      "famous"
+    ],
+    "correct": 0,
+    "kw": "precarious",
+    "logic": "كلمة precarious معناها مش آمن ومش ثابت، يعني unsafe.",
+    "category": "Vocabulary",
+    "difficulty": "Hard",
+    "cat": "synonyms",
+    "def": "not safe or stable"
+  },
+  {
+    "n": 4595,
+    "q": "The report was full of redundant details.",
+    "opts": [
+      "unnecessary",
+      "important",
+      "new",
+      "hidden"
+    ],
+    "correct": 0,
+    "kw": "redundant",
+    "logic": "كلمة redundant معناها زيادة عن اللزوم، يعني unnecessary.",
+    "category": "Vocabulary",
+    "difficulty": "Hard",
+    "cat": "synonyms",
+    "def": "not needed"
+  },
+  {
+    "n": 4596,
+    "q": "He was commended for his bravery.",
+    "opts": [
+      "punished",
+      "praised",
+      "paid",
+      "ignored"
+    ],
+    "correct": 1,
+    "kw": "commended",
+    "logic": "كلمة commended معناها اتمدح رسمياً، يعني praised.",
+    "category": "Vocabulary",
+    "difficulty": "Hard",
+    "cat": "synonyms",
+    "def": "to praise formally"
+  },
+  {
+    "n": 4597,
+    "q": "The general tried to appease the angry crowd.",
+    "opts": [
+      "scare",
+      "ignore",
+      "calm",
+      "invite"
+    ],
+    "correct": 2,
+    "kw": "appease",
+    "logic": "كلمة appease معناها يهدّي ويرضّي، يعني calm.",
+    "category": "Vocabulary",
+    "difficulty": "Hard",
+    "cat": "synonyms",
+    "def": "to make someone less angry"
+  },
+  {
+    "n": 4598,
+    "q": "Supplies were scarce after the storm.",
+    "opts": [
+      "plentiful",
+      "wet",
+      "costly",
+      "limited"
+    ],
+    "correct": 3,
+    "kw": "scarce",
+    "logic": "كلمة scarce معناها نادرة وقليلة، يعني limited.",
+    "category": "Vocabulary",
+    "difficulty": "Hard",
+    "cat": "synonyms",
+    "def": "not enough in amount"
   }
 ];
