@@ -673,7 +673,7 @@ const rawQuestionsData = [
     "category": "Vocabulary",
     "difficulty": "Easy",
     "cat": "synonyms",
-    "def": "hold back, restrain"
+    "def": "a disease caused by germs spreading in the body"
   },
   {
     "n": 42,
@@ -14708,7 +14708,7 @@ const rawQuestionsData = [
   },
   {
     "n": 900,
-    "q": "Rub this ointment into your skin. It will inhibit the infection's attempt to spread. The ointment will................... The spread of infection's.",
+    "q": "Rub this ointment into your skin. It will inhibit the infection's attempt to spread. The ointment will _____ the spread of the infection.",
     "opts": [
       "Block or slow down",
       "somewhat enhance",
@@ -73175,7 +73175,7 @@ const rawQuestionsData = [
       "at",
       "about"
     ],
-    "correct": 0,
+    "correct": 3,
     "kw": "dream about",
     "logic": "dream about معناها يحلم بحاجة أو يتمناها: بتحلم إنها تبقى مهندسة.",
     "category": "Vocabulary",
@@ -74401,7 +74401,7 @@ const rawQuestionsData = [
   },
   {
     "n": 4474,
-    "q": "Did I _____ A sleep last night while watching T.V?",
+    "q": "Did I _____ asleep last night while watching T.V?",
     "opts": [
       "fell",
       "fall",
