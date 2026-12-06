@@ -76091,23 +76091,6 @@ const rawQuestionsData = [
     "def": "appointment time: twelve ten"
   },
   {
-    "n": 4606,
-    "q": "Listen to the conversation; pay attention to the specific information given.\n\nMariam: I need to change my appointment. Is another time available?\nReceptionist: We can offer late in the morning on the final working day in July. Would that suit you?\nMariam: Yes, please book that time for me.\n\nWhen is the new appointment?",
-    "opts": [
-      "late in the morning",
-      "twenty-five past two",
-      "just before half past four",
-      "ten to six"
-    ],
-    "correct": 0,
-    "kw": "late in the morning",
-    "logic": "موظف الاستقبال عرض ميعاد جديد للموعد الساعة \"late in the morning\" والعميل وافق عليه، فالإجابة الصح هي late in the morning.",
-    "category": "Listening / Dialog",
-    "difficulty": "Medium",
-    "cat": "grammar",
-    "def": "appointment time: late in the morning"
-  },
-  {
     "n": 4607,
     "q": "Listen carefully to the short conversation.\n\nTarek: I need to change my appointment. Is another time available?\nReceptionist: We can offer just after lunch on Friday afternoon. Would that suit you?\nTarek: Yes, please book that time for me.\n\nWhen is the new appointment?",
     "opts": [
@@ -76123,23 +76106,6 @@ const rawQuestionsData = [
     "difficulty": "Easy",
     "cat": "grammar",
     "def": "appointment time: just after lunch"
-  },
-  {
-    "n": 4608,
-    "q": "Listen to the exchange and distinguish the confirmed detail from the surrounding information.\n\nDr Patel: I need to change my appointment. Is another time available?\nReceptionist: We can offer four fifteen on Monday morning. Would that suit you?\nDr Patel: Yes, please book that time for me.\n\nWhen is the new appointment?",
-    "opts": [
-      "six fifty",
-      "four fifteen",
-      "eight twenty-five",
-      "three forty"
-    ],
-    "correct": 1,
-    "kw": "four fifteen",
-    "logic": "موظف الاستقبال عرض ميعاد جديد للموعد الساعة \"four fifteen\" والعميل وافق عليه، فالإجابة الصح هي four fifteen.",
-    "category": "Listening / Dialog",
-    "difficulty": "Hard",
-    "cat": "grammar",
-    "def": "appointment time: four fifteen"
   },
   {
     "n": 4609,
@@ -76329,23 +76295,6 @@ const rawQuestionsData = [
     "def": "postponement reason: a train cancellation"
   },
   {
-    "n": 4620,
-    "q": "Listen closely. The speakers distinguish the principal detail from incidental information.\n\nDr Yasmin Qureshi: Has the event planned for the 27th of August at the conference room on the ground floor been moved?\nEvent organiser: Yes. We postponed it because of a scheduled systems upgrade affecting the review process; we’ll confirm the new date shortly.\nDr Yasmin Qureshi: I understand. I’ll wait for the update.\n\nWhy was the event postponed?",
-    "opts": [
-      "the venue’s provisional withdrawal, subject to confirmation",
-      "unanticipated engineering intervention on the principal line",
-      "a scheduled systems upgrade affecting the review process",
-      "a delay in transferring independently verified materials"
-    ],
-    "correct": 2,
-    "kw": "a scheduled systems upgrade affecting the review process",
-    "logic": "منظم الفعالية وضّح إنهم أجّلوا الحدث بسبب \"because of a scheduled systems upgrade affecting the review process\"، فالإجابة الصح هي a scheduled systems upgrade affecting the review process.",
-    "category": "Listening / Dialog",
-    "difficulty": "Hard",
-    "cat": "vocabulary",
-    "def": "postponement reason: a scheduled systems upgrade affecting the review process"
-  },
-  {
     "n": 4621,
     "q": "Listen to the conversation; pay attention to the specific information given.\n\nNicholas: Has the event planned for the third week of June at the professional development institute been moved?\nEvent organiser: Yes. We postponed it because of a revised assessment timetable; we’ll confirm the new date shortly.\nNicholas: I understand. I’ll wait for the update.\n\nWhy was the event postponed?",
     "opts": [
@@ -76397,91 +76346,6 @@ const rawQuestionsData = [
     "def": "delivered item: an authenticated protocol binder"
   },
   {
-    "n": 4624,
-    "q": "Listen to the conversation; pay attention to the specific information given.\n\nDalia: I’m calling about my parcel. What is causing the delay?\nDelivery adviser: The delivery of an independent evaluation summary was held up at the scientific conference centre during the sorting process.\nDalia: I see. When should I check again?\n\nWhat is being delivered?",
-    "opts": [
-      "a collaborative research agreement",
-      "an independent evaluation summary",
-      "a temporary project assignment",
-      "an updated safety assessment"
-    ],
-    "correct": 1,
-    "kw": "an independent evaluation summary",
-    "logic": "موظف التوصيل قال إن الشحنة اللي اتعطلت أثناء الفرز هي \"an independent evaluation summary\"، فالإجابة الصح هي an independent evaluation summary.",
-    "category": "Listening / Dialog",
-    "difficulty": "Medium",
-    "cat": "vocabulary",
-    "def": "delivered item: an independent evaluation summary"
-  },
-  {
-    "n": 4625,
-    "q": "Listen to the conversation.\n\nHany: I’m calling about my parcel. What is causing the delay?\nDelivery adviser: The delivery of a ticket was held up at the train platform during the sorting process.\nHany: I see. When should I check again?\n\nWhat is being delivered?",
-    "opts": [
-      "a ticket",
-      "a water bottle",
-      "a blue bag",
-      "a library card"
-    ],
-    "correct": 0,
-    "kw": "a ticket",
-    "logic": "موظف التوصيل قال إن الشحنة اللي اتعطلت أثناء الفرز هي \"a ticket\"، فالإجابة الصح هي a ticket.",
-    "category": "Listening / Dialog",
-    "difficulty": "Easy",
-    "cat": "vocabulary",
-    "def": "delivered item: a ticket"
-  },
-  {
-    "n": 4626,
-    "q": "Listen to the exchange and distinguish the confirmed detail from the surrounding information.\n\nDr Patel: I’m calling about my parcel. What is causing the delay?\nDelivery adviser: The delivery of a peer-reviewed evaluation report was held up at the cross-sector innovation centre during the sorting process.\nDr Patel: I see. When should I check again?\n\nWhat is being delivered?",
-    "opts": [
-      "a sample-registration log",
-      "a provisional governance framework",
-      "a peer-reviewed evaluation report",
-      "a set of historical photographs"
-    ],
-    "correct": 2,
-    "kw": "a peer-reviewed evaluation report",
-    "logic": "موظف التوصيل قال إن الشحنة اللي اتعطلت أثناء الفرز هي \"a peer-reviewed evaluation report\"، فالإجابة الصح هي a peer-reviewed evaluation report.",
-    "category": "Listening / Dialog",
-    "difficulty": "Hard",
-    "cat": "vocabulary",
-    "def": "delivered item: a peer-reviewed evaluation report"
-  },
-  {
-    "n": 4627,
-    "q": "Listen to the conversation; pay attention to the specific information given.\n\nRasha: I’m calling about my parcel. What is causing the delay?\nDelivery adviser: The delivery of a preliminary research proposal was held up at the scientific conference centre during the sorting process.\nRasha: I see. When should I check again?\n\nWhat is being delivered?",
-    "opts": [
-      "a temporary project assignment",
-      "a preliminary research proposal",
-      "an independent evaluation summary",
-      "a public consultation response"
-    ],
-    "correct": 1,
-    "kw": "a preliminary research proposal",
-    "logic": "موظف التوصيل قال إن الشحنة اللي اتعطلت أثناء الفرز هي \"a preliminary research proposal\"، فالإجابة الصح هي a preliminary research proposal.",
-    "category": "Listening / Dialog",
-    "difficulty": "Medium",
-    "cat": "vocabulary",
-    "def": "delivered item: a preliminary research proposal"
-  },
-  {
-    "n": 4628,
-    "q": "Listen carefully to the short conversation.\n\nDaniel: I’m calling about my parcel. What is causing the delay?\nDelivery adviser: The delivery of a return ticket was held up at the community centre during the sorting process.\nDaniel: I see. When should I check again?\n\nWhat is being delivered?",
-    "opts": [
-      "a camera battery",
-      "a return ticket",
-      "a reusable bottle",
-      "a concert programme"
-    ],
-    "correct": 1,
-    "kw": "a return ticket",
-    "logic": "موظف التوصيل قال إن الشحنة اللي اتعطلت أثناء الفرز هي \"a return ticket\"، فالإجابة الصح هي a return ticket.",
-    "category": "Listening / Dialog",
-    "difficulty": "Easy",
-    "cat": "vocabulary",
-    "def": "delivered item: a return ticket"
-  },
-  {
     "n": 4629,
     "q": "Listen to the exchange and distinguish the confirmed detail from the surrounding information.\n\nDr Ibrahim: I’m calling about my parcel. What is causing the delay?\nDelivery adviser: The delivery of a set of historical photographs was held up at the main distribution centre during the sorting process.\nDr Ibrahim: I see. When should I check again?\n\nWhat is being delivered?",
     "opts": [
@@ -76499,40 +76363,6 @@ const rawQuestionsData = [
     "def": "delivered item: a set of historical photographs"
   },
   {
-    "n": 4630,
-    "q": "Listen to the exchange and identify the key detail.\n\nMartin: I’m calling about my parcel. What is causing the delay?\nDelivery adviser: The delivery of a second-hand bicycle was held up at the public exhibition space during the sorting process.\nMartin: I see. When should I check again?\n\nWhat is being delivered?",
-    "opts": [
-      "a membership application",
-      "a detailed exhibition guide",
-      "a second-hand bicycle",
-      "a revised travel itinerary"
-    ],
-    "correct": 2,
-    "kw": "a second-hand bicycle",
-    "logic": "موظف التوصيل قال إن الشحنة اللي اتعطلت أثناء الفرز هي \"a second-hand bicycle\"، فالإجابة الصح هي a second-hand bicycle.",
-    "category": "Listening / Dialog",
-    "difficulty": "Medium",
-    "cat": "vocabulary",
-    "def": "delivered item: a second-hand bicycle"
-  },
-  {
-    "n": 4631,
-    "q": "Listen to the conversation.\n\nLina: I’m calling about my parcel. What is causing the delay?\nDelivery adviser: The delivery of a map was held up at the train platform during the sorting process.\nLina: I see. When should I check again?\n\nWhat is being delivered?",
-    "opts": [
-      "a student ID",
-      "a notebook",
-      "a map",
-      "a camera"
-    ],
-    "correct": 2,
-    "kw": "a map",
-    "logic": "موظف التوصيل قال إن الشحنة اللي اتعطلت أثناء الفرز هي \"a map\"، فالإجابة الصح هي a map.",
-    "category": "Listening / Dialog",
-    "difficulty": "Easy",
-    "cat": "vocabulary",
-    "def": "delivered item: a map"
-  },
-  {
     "n": 4632,
     "q": "Listen to the exchange and distinguish the confirmed detail from the surrounding information.\n\nAndrew Clarke: I’m calling about my parcel. What is causing the delay?\nDelivery adviser: The delivery of a cross-disciplinary grant dossier was held up at the main parcel depot during the sorting process.\nAndrew Clarke: I see. When should I check again?\n\nWhat is being delivered?",
     "opts": [
@@ -76548,57 +76378,6 @@ const rawQuestionsData = [
     "difficulty": "Hard",
     "cat": "vocabulary",
     "def": "delivered item: a cross-disciplinary grant dossier"
-  },
-  {
-    "n": 4633,
-    "q": "Listen to the exchange and identify the key detail.\n\nFadi: I’m calling about my parcel. What is causing the delay?\nDelivery adviser: The delivery of a local walking-tour map was held up at the public exhibition space during the sorting process.\nFadi: I see. When should I check again?\n\nWhat is being delivered?",
-    "opts": [
-      "a customer feedback form",
-      "a set of lecture notes",
-      "a local walking-tour map",
-      "a place on the weekend workshop"
-    ],
-    "correct": 2,
-    "kw": "a local walking-tour map",
-    "logic": "موظف التوصيل قال إن الشحنة اللي اتعطلت أثناء الفرز هي \"a local walking-tour map\"، فالإجابة الصح هي a local walking-tour map.",
-    "category": "Listening / Dialog",
-    "difficulty": "Medium",
-    "cat": "vocabulary",
-    "def": "delivered item: a local walking-tour map"
-  },
-  {
-    "n": 4634,
-    "q": "Listen to the conversation.\n\nOmar: I’m calling about my parcel. What is causing the delay?\nDelivery adviser: The delivery of a notebook was held up at the language class during the sorting process.\nOmar: I see. When should I check again?\n\nWhat is being delivered?",
-    "opts": [
-      "a notebook",
-      "a library card",
-      "a lunch box",
-      "a map"
-    ],
-    "correct": 0,
-    "kw": "a notebook",
-    "logic": "موظف التوصيل قال إن الشحنة اللي اتعطلت أثناء الفرز هي \"a notebook\"، فالإجابة الصح هي a notebook.",
-    "category": "Listening / Dialog",
-    "difficulty": "Easy",
-    "cat": "vocabulary",
-    "def": "delivered item: a notebook"
-  },
-  {
-    "n": 4635,
-    "q": "Listen closely. The speakers distinguish the principal detail from incidental information.\n\nDr Yasmin Qureshi: I’m checking my reservation, booked under Dr Yasmin Qureshi. How long is the stay?\nHotel receptionist: It is for five business days from the date of authorisation. Your room will be ready from eight forty-five.\nDr Yasmin Qureshi: That’s right. Thank you for confirming.\n\nHow long is the reservation?",
-    "opts": [
-      "five business days from the date of authorisation",
-      "an initial three-month period, without presumption of renewal",
-      "one and a half working days, without prejudice to extension",
-      "two consecutive evidentiary sessions"
-    ],
-    "correct": 0,
-    "kw": "five business days from the date of authorisation",
-    "logic": "موظف استقبال الفندق أكد إن مدة الحجز هي \"five business days from the date of authorisation\"، عشان كدا الإجابة الصح هي five business days from the date of authorisation.",
-    "category": "Listening / Dialog",
-    "difficulty": "Hard",
-    "cat": "grammar",
-    "def": "stay duration: five business days from the date of authorisation"
   },
   {
     "n": 4636,
@@ -76635,23 +76414,6 @@ const rawQuestionsData = [
     "def": "stay duration: two nights"
   },
   {
-    "n": 4638,
-    "q": "Listen to the exchange and distinguish the confirmed detail from the surrounding information.\n\nLeila Mansour: I’m checking my reservation, booked under Leila Mansour. How long is the stay?\nHotel receptionist: It is for two consecutive panel sessions. Your room will be ready from no later than ten on Thursday.\nLeila Mansour: That’s right. Thank you for confirming.\n\nHow long is the reservation?",
-    "opts": [
-      "one full academic term",
-      "an initial three-month period, subject to review",
-      "one and a half working days, inclusive of review",
-      "two consecutive panel sessions"
-    ],
-    "correct": 3,
-    "kw": "two consecutive panel sessions",
-    "logic": "موظف استقبال الفندق أكد إن مدة الحجز هي \"two consecutive panel sessions\"، عشان كدا الإجابة الصح هي two consecutive panel sessions.",
-    "category": "Listening / Dialog",
-    "difficulty": "Hard",
-    "cat": "grammar",
-    "def": "stay duration: two consecutive panel sessions"
-  },
-  {
     "n": 4639,
     "q": "Listen to the conversation; pay attention to the specific information given.\n\nMichael: I’m checking my reservation, booked under Michael. How long is the stay?\nHotel receptionist: It is for three weeks, subject to review. Your room will be ready from twenty-five past eight.\nMichael: That’s right. Thank you for confirming.\n\nHow long is the reservation?",
     "opts": [
@@ -76686,23 +76448,6 @@ const rawQuestionsData = [
     "def": "stay duration: one full week"
   },
   {
-    "n": 4641,
-    "q": "Listen closely. The speakers distinguish the principal detail from incidental information.\n\nDr Amelia Roth: I’m checking my reservation, booked under Dr Amelia Roth. How long is the stay?\nHotel receptionist: It is for two consecutive evidentiary sessions. Your room will be ready from five past twelve.\nDr Amelia Roth: That’s right. Thank you for confirming.\n\nHow long is the reservation?",
-    "opts": [
-      "two consecutive evidentiary sessions",
-      "one academic term, absent a contrary determination",
-      "an initial three-month period, without presumption of renewal",
-      "one and a half working days, without prejudice to extension"
-    ],
-    "correct": 0,
-    "kw": "two consecutive evidentiary sessions",
-    "logic": "موظف استقبال الفندق أكد إن مدة الحجز هي \"two consecutive evidentiary sessions\"، عشان كدا الإجابة الصح هي two consecutive evidentiary sessions.",
-    "category": "Listening / Dialog",
-    "difficulty": "Hard",
-    "cat": "grammar",
-    "def": "stay duration: two consecutive evidentiary sessions"
-  },
-  {
     "n": 4642,
     "q": "Listen to the exchange and identify the key detail.\n\nLayla: I’m checking my reservation, booked under Layla. How long is the stay?\nHotel receptionist: It is for two consecutive days. Your room will be ready from quarter past eight.\nLayla: That’s right. Thank you for confirming.\n\nHow long is the reservation?",
     "opts": [
@@ -76735,23 +76480,6 @@ const rawQuestionsData = [
     "difficulty": "Easy",
     "cat": "grammar",
     "def": "stay duration: four weeks"
-  },
-  {
-    "n": 4644,
-    "q": "Listen to the exchange and distinguish the confirmed detail from the surrounding information.\n\nDr Chen: I’m checking my reservation, booked under Dr Chen. How long is the stay?\nHotel receptionist: It is for four weeks during the initial implementation phase. Your room will be ready from a quarter past nine.\nDr Chen: That’s right. Thank you for confirming.\n\nHow long is the reservation?",
-    "opts": [
-      "one and a half working days, inclusive of review",
-      "two consecutive panel sessions",
-      "three weeks, pending further assessment",
-      "four weeks during the initial implementation phase"
-    ],
-    "correct": 3,
-    "kw": "four weeks during the initial implementation phase",
-    "logic": "موظف استقبال الفندق أكد إن مدة الحجز هي \"four weeks during the initial implementation phase\"، عشان كدا الإجابة الصح هي four weeks during the initial implementation phase.",
-    "category": "Listening / Dialog",
-    "difficulty": "Hard",
-    "cat": "grammar",
-    "def": "stay duration: four weeks during the initial implementation phase"
   },
   {
     "n": 4645,
@@ -76956,23 +76684,6 @@ const rawQuestionsData = [
     "difficulty": "Hard",
     "cat": "vocabulary",
     "def": "required item: a cross-disciplinary grant dossier"
-  },
-  {
-    "n": 4657,
-    "q": "Listen to the exchange and identify the key detail.\n\nMartin: I’m preparing for the workshop. What should I bring?\nColleague: Please bring a place on the weekend workshop; the presentation starts at twenty to two, and the equipment is already there.\nMartin: All right. I’ll make sure I have it.\n\nWhat should be brought to the workshop?",
-    "opts": [
-      "a set of lecture notes",
-      "a second-hand bicycle",
-      "a place on the weekend workshop",
-      "a local walking-tour map"
-    ],
-    "correct": 2,
-    "kw": "a place on the weekend workshop",
-    "logic": "الزميل في المحادثة طلب إحضار \"a place on the weekend workshop\" للورشة لأن باقي المعدات موجودة أصلاً، فالإجابة الصح هي a place on the weekend workshop.",
-    "category": "Listening / Dialog",
-    "difficulty": "Medium",
-    "cat": "vocabulary",
-    "def": "required item: a place on the weekend workshop"
   },
   {
     "n": 4658,
@@ -77383,40 +77094,6 @@ const rawQuestionsData = [
     "def": "requested item: a cold-brew coffee"
   },
   {
-    "n": 4682,
-    "q": "Listen to the conversation.\n\nLina: I ordered tea, but I meant to have a cup of tea. Could you change it?\nCafé server: Of course. I’ll change the order and bring a cup of tea to your table at the park café.\nLina: Thanks. Please let me know if there is a difference in price.\n\nWhat does the customer want instead?",
-    "opts": [
-      "a hot chocolate",
-      "orange juice",
-      "black coffee",
-      "a cup of tea"
-    ],
-    "correct": 3,
-    "kw": "a cup of tea",
-    "logic": "العميل قال إنه طلب شاي بالغلط وكان قصده يطلب \"a cup of tea\"، والجرسون وافق يغير الطلب، فالإجابة الصح هي a cup of tea.",
-    "category": "Listening / Dialog",
-    "difficulty": "Easy",
-    "cat": "vocabulary",
-    "def": "requested item: a cup of tea"
-  },
-  {
-    "n": 4683,
-    "q": "Listen to the exchange and distinguish the confirmed detail from the surrounding information.\n\nDr Patel: Which programme would you recommend for visitors?\nMuseum guide: A professional negotiation simulation is designed for today’s visitors and begins at twelve ten.\nDr Patel: That sounds suitable. I’ll sign up.\n\nWhich programme does the guide recommend?",
-    "opts": [
-      "a professional negotiation simulation",
-      "a coastal-resilience assessment exercise",
-      "a comparative-policy roundtable",
-      "a collaborative methods-replication session"
-    ],
-    "correct": 0,
-    "kw": "a professional negotiation simulation",
-    "logic": "المرشد رشّح برنامج \"a professional negotiation simulation\" لأنه أنسب واحد لزوار النهاردة، فالإجابة الصح هي a professional negotiation simulation.",
-    "category": "Listening / Dialog",
-    "difficulty": "Hard",
-    "cat": "vocabulary",
-    "def": "recommended programme: a professional negotiation simulation"
-  },
-  {
     "n": 4684,
     "q": "Listen to the exchange and identify the key detail.\n\nAmira: Which programme would you recommend for visitors?\nMuseum guide: The local history discussion is designed for today’s visitors and begins at twenty-five to five.\nAmira: That sounds suitable. I’ll sign up.\n\nWhich programme does the guide recommend?",
     "opts": [
@@ -77449,23 +77126,6 @@ const rawQuestionsData = [
     "difficulty": "Easy",
     "cat": "vocabulary",
     "def": "recommended programme: a cooking class"
-  },
-  {
-    "n": 4686,
-    "q": "Listen to the exchange and distinguish the confirmed detail from the surrounding information.\n\nProfessor Hughes: Which programme would you recommend for visitors?\nMuseum guide: An interdisciplinary policy-design seminar is designed for today’s visitors and begins at ten minutes to five.\nProfessor Hughes: That sounds suitable. I’ll sign up.\n\nWhich programme does the guide recommend?",
-    "opts": [
-      "a comparative-policy roundtable",
-      "a collaborative methods-replication session",
-      "an interdisciplinary policy-design seminar",
-      "a coastal-resilience assessment exercise"
-    ],
-    "correct": 2,
-    "kw": "an interdisciplinary policy-design seminar",
-    "logic": "المرشد رشّح برنامج \"an interdisciplinary policy-design seminar\" لأنه أنسب واحد لزوار النهاردة، فالإجابة الصح هي an interdisciplinary policy-design seminar.",
-    "category": "Listening / Dialog",
-    "difficulty": "Hard",
-    "cat": "vocabulary",
-    "def": "recommended programme: an interdisciplinary policy-design seminar"
   },
   {
     "n": 4687,
@@ -77502,23 +77162,6 @@ const rawQuestionsData = [
     "def": "recommended programme: a beginner’s yoga class"
   },
   {
-    "n": 4689,
-    "q": "Listen closely. The speakers distinguish the principal detail from incidental information.\n\nProfessor Karim El-Masri: Which programme would you recommend for visitors?\nMuseum guide: An interdisciplinary constitutional-interpretation forum is designed for today’s visitors and begins at a quarter to eight.\nProfessor Karim El-Masri: That sounds suitable. I’ll sign up.\n\nWhich programme does the guide recommend?",
-    "opts": [
-      "a comparative-institutional accountability roundtable",
-      "a collaborative replication and standards audit",
-      "a cross-jurisdictional evidentiary review workshop",
-      "an interdisciplinary constitutional-interpretation forum"
-    ],
-    "correct": 3,
-    "kw": "an interdisciplinary constitutional-interpretation forum",
-    "logic": "المرشد رشّح برنامج \"an interdisciplinary constitutional-interpretation forum\" لأنه أنسب واحد لزوار النهاردة، فالإجابة الصح هي an interdisciplinary constitutional-interpretation forum.",
-    "category": "Listening / Dialog",
-    "difficulty": "Hard",
-    "cat": "vocabulary",
-    "def": "recommended programme: an interdisciplinary constitutional-interpretation forum"
-  },
-  {
     "n": 4690,
     "q": "Listen to the exchange and identify the key detail.\n\nJames: Which programme would you recommend for visitors?\nMuseum guide: A weekend conservation course is designed for today’s visitors and begins at twenty-five to five.\nJames: That sounds suitable. I’ll sign up.\n\nWhich programme does the guide recommend?",
     "opts": [
@@ -77553,23 +77196,6 @@ const rawQuestionsData = [
     "def": "recommended programme: a picnic"
   },
   {
-    "n": 4692,
-    "q": "Listen closely. The speakers distinguish the principal detail from incidental information.\n\nDr Yasmin Qureshi: Which programme would you recommend for visitors?\nMuseum guide: An independent procedural-legitimacy assessment is designed for today’s visitors and begins at ten minutes past nine.\nDr Yasmin Qureshi: That sounds suitable. I’ll sign up.\n\nWhich programme does the guide recommend?",
-    "opts": [
-      "a public lecture on regulatory harmonisation",
-      "an independent procedural-legitimacy assessment",
-      "a guided provenance audit of the special collections",
-      "an interdisciplinary constitutional-interpretation forum"
-    ],
-    "correct": 1,
-    "kw": "an independent procedural-legitimacy assessment",
-    "logic": "المرشد رشّح برنامج \"an independent procedural-legitimacy assessment\" لأنه أنسب واحد لزوار النهاردة، فالإجابة الصح هي an independent procedural-legitimacy assessment.",
-    "category": "Listening / Dialog",
-    "difficulty": "Hard",
-    "cat": "vocabulary",
-    "def": "recommended programme: an independent procedural-legitimacy assessment"
-  },
-  {
     "n": 4693,
     "q": "Listen to the exchange and identify the key detail.\n\nGeorge: Which programme would you recommend for visitors?\nMuseum guide: A beginner sailing lesson is designed for today’s visitors and begins just before eleven.\nGeorge: That sounds suitable. I’ll sign up.\n\nWhich programme does the guide recommend?",
     "opts": [
@@ -77585,23 +77211,6 @@ const rawQuestionsData = [
     "difficulty": "Medium",
     "cat": "vocabulary",
     "def": "recommended programme: a beginner sailing lesson"
-  },
-  {
-    "n": 4694,
-    "q": "Listen to the conversation.\n\nHany: Which programme would you recommend for visitors?\nMuseum guide: The football game is designed for today’s visitors and begins at seven fifteen.\nHany: That sounds suitable. I’ll sign up.\n\nWhich programme does the guide recommend?",
-    "opts": [
-      "a film club",
-      "a swimming lesson",
-      "a football game",
-      "a picnic"
-    ],
-    "correct": 2,
-    "kw": "a football game",
-    "logic": "designed for معناها معمول مخصوص لـ، والمرشد قال \"The football game is designed for today’s visitors and begins at seven fifteen\". فالإجابة هي a football game.",
-    "category": "Listening / Dialog",
-    "difficulty": "Easy",
-    "cat": "vocabulary",
-    "def": "recommended programme: a football game"
   },
   {
     "n": 4695,
@@ -77653,23 +77262,6 @@ const rawQuestionsData = [
     "difficulty": "Easy",
     "cat": "grammar",
     "def": "scheduled activity: a guided city walk"
-  },
-  {
-    "n": 4698,
-    "q": "Listen to the exchange and distinguish the confirmed detail from the surrounding information.\n\nHelen Brooks: I’d like to join the next available session.\nCourse coordinator: An independent research-governance review is scheduled for the 9th of January at the town hall information office. I can reserve a place for you.\nHelen Brooks: Please do. I’ll arrive a little early.\n\nWhich activity is scheduled?",
-    "opts": [
-      "a professional negotiation simulation",
-      "an independent research-governance review",
-      "an interdisciplinary policy-design seminar",
-      "a public lecture on institutional accountability"
-    ],
-    "correct": 1,
-    "kw": "an independent research-governance review",
-    "logic": "منسق الكورس أكد إن النشاط المتحدد له معاد هو \"an independent research-governance review\" وعرض حجز مكان، فالإجابة الصح هي an independent research-governance review.",
-    "category": "Listening / Dialog",
-    "difficulty": "Hard",
-    "cat": "grammar",
-    "def": "scheduled activity: an independent research-governance review"
   },
   {
     "n": 4699,
@@ -77740,23 +77332,6 @@ const rawQuestionsData = [
     "def": "scheduled activity: a short course on environmental assessment"
   },
   {
-    "n": 4703,
-    "q": "Listen to the conversation.\n\nHany: I’d like to join the next available session.\nCourse coordinator: A dance lesson is scheduled for Monday at the train platform. I can reserve a place for you.\nHany: Please do. I’ll arrive a little early.\n\nWhich activity is scheduled?",
-    "opts": [
-      "a walking tour",
-      "a dance lesson",
-      "a swimming lesson",
-      "a cooking class"
-    ],
-    "correct": 1,
-    "kw": "a dance lesson",
-    "logic": "منسق الكورس أكد إن النشاط المتحدد له معاد هو \"a dance lesson\" وعرض حجز مكان، فالإجابة الصح هي a dance lesson.",
-    "category": "Listening / Dialog",
-    "difficulty": "Easy",
-    "cat": "grammar",
-    "def": "scheduled activity: a dance lesson"
-  },
-  {
     "n": 4704,
     "q": "Listen to the exchange and distinguish the confirmed detail from the surrounding information.\n\nAndrew Clarke: I’d like to join the next available session.\nCourse coordinator: A stakeholder-evidence synthesis workshop is scheduled for the 8th of July at the science museum main entrance. I can reserve a place for you.\nAndrew Clarke: Please do. I’ll arrive a little early.\n\nWhich activity is scheduled?",
     "opts": [
@@ -77789,23 +77364,6 @@ const rawQuestionsData = [
     "difficulty": "Medium",
     "cat": "grammar",
     "def": "scheduled activity: a public lecture on urban design"
-  },
-  {
-    "n": 4706,
-    "q": "Listen carefully to the short conversation.\n\nMariam: I’d like to join the next available session.\nCourse coordinator: An evening concert is scheduled for Thursday morning at the community centre. I can reserve a place for you.\nMariam: Please do. I’ll arrive a little early.\n\nWhich activity is scheduled?",
-    "opts": [
-      "an evening concert",
-      "a weekend book club",
-      "a language exchange",
-      "a family cycling trip"
-    ],
-    "correct": 0,
-    "kw": "an evening concert",
-    "logic": "منسق الكورس أكد إن النشاط المتحدد له معاد هو \"an evening concert\" وعرض حجز مكان، فالإجابة الصح هي an evening concert.",
-    "category": "Listening / Dialog",
-    "difficulty": "Easy",
-    "cat": "grammar",
-    "def": "scheduled activity: an evening concert"
   },
   {
     "n": 4707,
@@ -78063,23 +77621,6 @@ const rawQuestionsData = [
     "def": "available activity: a short course on environmental assessment"
   },
   {
-    "n": 4722,
-    "q": "Read the notice.\n\nWEEKEND PROGRAMME\nThe centre is running an English class on Monday at the bus station. Places are limited, so visitors should register before eleven thirty.\n\nA visitor wants to reserve a place.\n\nWhich activity can visitors sign up for?",
-    "opts": [
-      "an English class",
-      "a walking tour",
-      "a music lesson",
-      "a football game"
-    ],
-    "correct": 0,
-    "kw": "an English class",
-    "logic": "الإعلان بيوضح إن المركز منظم نشاط \"an English class\" والأماكن محدودة فلازم التسجيل بدري، عشان كدا الإجابة الصح هي an English class.",
-    "category": "Reading Comprehension",
-    "difficulty": "Easy",
-    "cat": "vocabulary",
-    "def": "available activity: an English class"
-  },
-  {
     "n": 4723,
     "q": "The formal notice records the following arrangements.\n\nWEEKEND PROGRAMME\nThe centre is running a stakeholder-evidence synthesis workshop on Thursday morning at the leisure centre front desk. Places are limited, so visitors should register before five thirty-five.\n\nA visitor wants to reserve a place.\n\nWhich activity can visitors sign up for?",
     "opts": [
@@ -78095,40 +77636,6 @@ const rawQuestionsData = [
     "difficulty": "Hard",
     "cat": "vocabulary",
     "def": "available activity: a stakeholder-evidence synthesis workshop"
-  },
-  {
-    "n": 4724,
-    "q": "The following practical updates have been shared.\n\nWEEKEND PROGRAMME\nThe centre is running a neighbourhood film evening on Tuesday afternoon at the university sports club. Places are limited, so visitors should register before midday.\n\nA visitor wants to reserve a place.\n\nWhich activity can visitors sign up for?",
-    "opts": [
-      "a neighbourhood film evening",
-      "a community cooking project",
-      "a weekend conservation course",
-      "a public speaking session"
-    ],
-    "correct": 0,
-    "kw": "a neighbourhood film evening",
-    "logic": "الإعلان بيوضح إن المركز منظم نشاط \"a neighbourhood film evening\" والأماكن محدودة فلازم التسجيل بدري، عشان كدا الإجابة الصح هي a neighbourhood film evening.",
-    "category": "Reading Comprehension",
-    "difficulty": "Medium",
-    "cat": "vocabulary",
-    "def": "available activity: a neighbourhood film evening"
-  },
-  {
-    "n": 4725,
-    "q": "Read the notice.\n\nWEEKEND PROGRAMME\nThe centre is running a cooking class on Friday at the bus station. Places are limited, so visitors should register before eleven thirty.\n\nA visitor wants to reserve a place.\n\nWhich activity can visitors sign up for?",
-    "opts": [
-      "a cooking class",
-      "a swimming lesson",
-      "a walking tour",
-      "a music lesson"
-    ],
-    "correct": 0,
-    "kw": "a cooking class",
-    "logic": "الإعلان بيوضح إن المركز منظم نشاط \"a cooking class\" والأماكن محدودة فلازم التسجيل بدري، عشان كدا الإجابة الصح هي a cooking class.",
-    "category": "Reading Comprehension",
-    "difficulty": "Easy",
-    "cat": "vocabulary",
-    "def": "available activity: a cooking class"
   },
   {
     "n": 4726,
@@ -78148,40 +77655,6 @@ const rawQuestionsData = [
     "def": "available activity: a guided provenance audit of the special collections"
   },
   {
-    "n": 4727,
-    "q": "The organisation circulated the following service update.\n\nWEEKEND PROGRAMME\nThe centre is running a stakeholder consultation workshop on Sunday after the inspection at the coastal conservation office. Places are limited, so visitors should register before late in the morning.\n\nA visitor wants to reserve a place.\n\nWhich activity can visitors sign up for?",
-    "opts": [
-      "a short course on environmental assessment",
-      "a guided architectural heritage tour",
-      "a cross-departmental planning session",
-      "a stakeholder consultation workshop"
-    ],
-    "correct": 3,
-    "kw": "a stakeholder consultation workshop",
-    "logic": "الإعلان بيوضح إن المركز منظم نشاط \"a stakeholder consultation workshop\" والأماكن محدودة فلازم التسجيل بدري، عشان كدا الإجابة الصح هي a stakeholder consultation workshop.",
-    "category": "Reading Comprehension",
-    "difficulty": "Medium",
-    "cat": "vocabulary",
-    "def": "available activity: a stakeholder consultation workshop"
-  },
-  {
-    "n": 4728,
-    "q": "Read the message and notice.\n\nWEEKEND PROGRAMME\nThe centre is running a family cycling trip on the 22nd of July at the indoor sports centre. Places are limited, so visitors should register before lunch.\n\nA visitor wants to reserve a place.\n\nWhich activity can visitors sign up for?",
-    "opts": [
-      "a language exchange",
-      "a first-aid course",
-      "a local history tour",
-      "a family cycling trip"
-    ],
-    "correct": 3,
-    "kw": "a family cycling trip",
-    "logic": "الإعلان بيوضح إن المركز منظم نشاط \"a family cycling trip\" والأماكن محدودة فلازم التسجيل بدري، عشان كدا الإجابة الصح هي a family cycling trip.",
-    "category": "Reading Comprehension",
-    "difficulty": "Easy",
-    "cat": "vocabulary",
-    "def": "available activity: a family cycling trip"
-  },
-  {
     "n": 4729,
     "q": "The formal notice records the following arrangements.\n\nACTIVITY SCHEDULE\nThe centre offers a comparative-policy roundtable on the 9th of January. The class meets at the institute for comparative policy; please arrive ten minutes before six fifty.\n\nA visitor looks for a class to join.\n\nWhich class is offered at the centre?",
     "opts": [
@@ -78197,23 +77670,6 @@ const rawQuestionsData = [
     "difficulty": "Hard",
     "cat": "vocabulary",
     "def": "offered class: a comparative-policy roundtable"
-  },
-  {
-    "n": 4730,
-    "q": "The organisation circulated the following service update.\n\nACTIVITY SCHEDULE\nThe centre offers a guided architectural heritage tour on Sunday after the inspection. The class meets at the urban sustainability forum; please arrive ten minutes before shortly after half past ten.\n\nA visitor looks for a class to join.\n\nWhich class is offered at the centre?",
-    "opts": [
-      "a coastal habitat survey",
-      "a guided architectural heritage tour",
-      "a public lecture on urban design",
-      "a professional mediation exercise"
-    ],
-    "correct": 1,
-    "kw": "a guided architectural heritage tour",
-    "logic": "offers معناها بيقدّم، والنص بيقول \"The centre offers a guided architectural heritage tour on Sunday after the inspection\". فالإجابة هي a guided architectural heritage tour.",
-    "category": "Reading Comprehension",
-    "difficulty": "Medium",
-    "cat": "vocabulary",
-    "def": "offered class: a guided architectural heritage tour"
   },
   {
     "n": 4731,
@@ -78301,40 +77757,6 @@ const rawQuestionsData = [
     "def": "offered class: a collaborative replication and standards audit"
   },
   {
-    "n": 4736,
-    "q": "The organisation circulated the following service update.\n\nACTIVITY SCHEDULE\nThe centre offers a coastal habitat survey on Tuesday after the site visit. The class meets at the scientific conference centre; please arrive ten minutes before late in the morning.\n\nA visitor looks for a class to join.\n\nWhich class is offered at the centre?",
-    "opts": [
-      "a policy-evaluation roundtable",
-      "a collaborative data-analysis session",
-      "a stakeholder consultation workshop",
-      "a coastal habitat survey"
-    ],
-    "correct": 3,
-    "kw": "a coastal habitat survey",
-    "logic": "offers معناها بيقدّم، والنص بيقول \"The centre offers a coastal habitat survey on Tuesday after the site visit\". فالإجابة هي a coastal habitat survey.",
-    "category": "Reading Comprehension",
-    "difficulty": "Medium",
-    "cat": "vocabulary",
-    "def": "offered class: a coastal habitat survey"
-  },
-  {
-    "n": 4737,
-    "q": "Read the notice.\n\nACTIVITY SCHEDULE\nThe centre offers a picnic on the 20th of July. The class meets at the café; please arrive ten minutes before ten o’clock.\n\nA visitor looks for a class to join.\n\nWhich class is offered at the centre?",
-    "opts": [
-      "a picnic",
-      "a swimming lesson",
-      "a cooking class",
-      "a walking tour"
-    ],
-    "correct": 0,
-    "kw": "a picnic",
-    "logic": "جدول الأنشطة بيوضح إن المركز بيقدم نشاط/كورس \"a picnic\"، فالإجابة الصح هي a picnic.",
-    "category": "Reading Comprehension",
-    "difficulty": "Easy",
-    "cat": "vocabulary",
-    "def": "offered class: a picnic"
-  },
-  {
     "n": 4738,
     "q": "The formal notice records the following arrangements.\n\nACTIVITY SCHEDULE\nThe centre offers a professional negotiation simulation on the 8th of July. The class meets at the institute for comparative policy; please arrive ten minutes before ten minutes to five.\n\nA visitor looks for a class to join.\n\nWhich class is offered at the centre?",
     "opts": [
@@ -78350,23 +77772,6 @@ const rawQuestionsData = [
     "difficulty": "Hard",
     "cat": "vocabulary",
     "def": "offered class: a professional negotiation simulation"
-  },
-  {
-    "n": 4739,
-    "q": "The organisation circulated the following service update.\n\nACTIVITY SCHEDULE\nThe centre offers a collaborative data-analysis session on the final working day in July. The class meets at the urban sustainability forum; please arrive ten minutes before shortly after half past ten.\n\nA visitor looks for a class to join.\n\nWhich class is offered at the centre?",
-    "opts": [
-      "an independent research seminar",
-      "a public lecture on urban design",
-      "a professional mediation exercise",
-      "a collaborative data-analysis session"
-    ],
-    "correct": 3,
-    "kw": "a collaborative data-analysis session",
-    "logic": "offers معناها بيقدّم، والنص بيقول \"The centre offers a collaborative data-analysis session on the final working day in July\". فالإجابة هي a collaborative data-analysis session.",
-    "category": "Reading Comprehension",
-    "difficulty": "Medium",
-    "cat": "vocabulary",
-    "def": "offered class: a collaborative data-analysis session"
   },
   {
     "n": 4740,
@@ -78403,23 +77808,6 @@ const rawQuestionsData = [
     "def": "delay cause: necessary infrastructure remediation"
   },
   {
-    "n": 4742,
-    "q": "The organisation circulated the following service update.\n\nTRAVEL UPDATE\nThe service expected at twenty-five past two is delayed because of a revised assessment timetable. Passengers should remain in the waiting area.\n\nA passenger asks why the service is late.\n\nWhat is given as the reason for the delay?",
-    "opts": [
-      "a scheduled systems upgrade",
-      "exceptionally high traffic volumes",
-      "a revised assessment timetable",
-      "unplanned engineering work"
-    ],
-    "correct": 2,
-    "kw": "a revised assessment timetable",
-    "logic": "كلمة delayed معناها اتأخّر، وبعدها because of بتيجي قبل السبب على طول: \"The service expected at twenty-five past two is delayed because of a revised assessment timetable\". فالإجابة هي a revised assessment timetable.",
-    "category": "Reading Comprehension",
-    "difficulty": "Medium",
-    "cat": "vocabulary",
-    "def": "delay cause: a revised assessment timetable"
-  },
-  {
     "n": 4743,
     "q": "Read the notice.\n\nTRAVEL UPDATE\nThe service expected at noon is delayed because of a late train. Passengers should remain in the waiting area.\n\nA passenger asks why the service is late.\n\nWhat is given as the reason for the delay?",
     "opts": [
@@ -78435,57 +77823,6 @@ const rawQuestionsData = [
     "difficulty": "Easy",
     "cat": "vocabulary",
     "def": "delay cause: a late train"
-  },
-  {
-    "n": 4744,
-    "q": "The published notice, subject to the arrangements stated, reads as follows.\n\nTRAVEL UPDATE\nThe service expected at seven thirty-five is delayed because of a delay in transferring independently verified materials. Passengers should remain in the waiting area.\n\nA passenger asks why the service is late.\n\nWhat is given as the reason for the delay?",
-    "opts": [
-      "a delay in transferring independently verified materials",
-      "a revised timetable adopted by the assessment panel",
-      "exceptional congestion on the designated approach route",
-      "an authoritative severe-weather determination"
-    ],
-    "correct": 0,
-    "kw": "a delay in transferring independently verified materials",
-    "logic": "تحديث السفر (Travel Update) بيقول إن الخدمة اتأخرت بسبب \"because of a delay in transferring independently verified materials\"، فسبب التأخير هو a delay in transferring independently verified materials.",
-    "category": "Reading Comprehension",
-    "difficulty": "Hard",
-    "cat": "vocabulary",
-    "def": "delay cause: a delay in transferring independently verified materials"
-  },
-  {
-    "n": 4745,
-    "q": "The organisation circulated the following service update.\n\nTRAVEL UPDATE\nThe service expected shortly after seven is delayed because of a delay in receiving specialist materials. Passengers should remain in the waiting area.\n\nA passenger asks why the service is late.\n\nWhat is given as the reason for the delay?",
-    "opts": [
-      "a scheduled systems upgrade",
-      "a revised assessment timetable",
-      "a delay in receiving specialist materials",
-      "unplanned engineering work"
-    ],
-    "correct": 2,
-    "kw": "a delay in receiving specialist materials",
-    "logic": "تحديث السفر (Travel Update) بيقول إن الخدمة اتأخرت بسبب \"because of a delay in receiving specialist materials\"، فسبب التأخير هو a delay in receiving specialist materials.",
-    "category": "Reading Comprehension",
-    "difficulty": "Medium",
-    "cat": "vocabulary",
-    "def": "delay cause: a delay in receiving specialist materials"
-  },
-  {
-    "n": 4746,
-    "q": "Read the message and notice.\n\nTRAVEL UPDATE\nThe service expected at seven fifteen is delayed because of a delayed delivery. Passengers should remain in the waiting area.\n\nA passenger asks why the service is late.\n\nWhat is given as the reason for the delay?",
-    "opts": [
-      "a delayed delivery",
-      "an unexpected staff shortage",
-      "a change of room",
-      "a train cancellation"
-    ],
-    "correct": 0,
-    "kw": "a delayed delivery",
-    "logic": "كلمة delayed معناها اتأخّر، وبعدها because of بتيجي قبل السبب على طول: \"The service expected at seven fifteen is delayed because of a delayed delivery\". فالإجابة هي a delayed delivery.",
-    "category": "Reading Comprehension",
-    "difficulty": "Easy",
-    "cat": "vocabulary",
-    "def": "delay cause: a delayed delivery"
   },
   {
     "n": 4747,
@@ -78539,40 +77876,6 @@ const rawQuestionsData = [
     "def": "delay cause: a power cut"
   },
   {
-    "n": 4750,
-    "q": "The published notice, subject to the arrangements stated, reads as follows.\n\nTRAVEL UPDATE\nThe service expected at eleven fifty-five is delayed because of a scheduled systems upgrade affecting the review process. Passengers should remain in the waiting area.\n\nA passenger asks why the service is late.\n\nWhat is given as the reason for the delay?",
-    "opts": [
-      "a revised timetable adopted by the assessment panel",
-      "exceptional congestion on the designated approach route",
-      "a scheduled systems upgrade affecting the review process",
-      "unanticipated engineering intervention on the principal line"
-    ],
-    "correct": 2,
-    "kw": "a scheduled systems upgrade affecting the review process",
-    "logic": "تحديث السفر (Travel Update) بيقول إن الخدمة اتأخرت بسبب \"because of a scheduled systems upgrade affecting the review process\"، فسبب التأخير هو a scheduled systems upgrade affecting the review process.",
-    "category": "Reading Comprehension",
-    "difficulty": "Hard",
-    "cat": "vocabulary",
-    "def": "delay cause: a scheduled systems upgrade affecting the review process"
-  },
-  {
-    "n": 4751,
-    "q": "The organisation circulated the following service update.\n\nTRAVEL UPDATE\nThe service expected shortly after seven is delayed because of a scheduled systems upgrade. Passengers should remain in the waiting area.\n\nA passenger asks why the service is late.\n\nWhat is given as the reason for the delay?",
-    "opts": [
-      "a scheduled systems upgrade",
-      "a delay in receiving specialist materials",
-      "a change in the venue’s availability",
-      "unplanned engineering work"
-    ],
-    "correct": 0,
-    "kw": "a scheduled systems upgrade",
-    "logic": "تحديث السفر (Travel Update) بيقول إن الخدمة اتأخرت بسبب \"because of a scheduled systems upgrade\"، فسبب التأخير هو a scheduled systems upgrade.",
-    "category": "Reading Comprehension",
-    "difficulty": "Medium",
-    "cat": "vocabulary",
-    "def": "delay cause: a scheduled systems upgrade"
-  },
-  {
     "n": 4752,
     "q": "Read the message and notice.\n\nTRAVEL UPDATE\nThe service expected at seven fifteen is delayed because of essential roadworks. Passengers should remain in the waiting area.\n\nA passenger asks why the service is late.\n\nWhat is given as the reason for the delay?",
     "opts": [
@@ -78588,23 +77891,6 @@ const rawQuestionsData = [
     "difficulty": "Easy",
     "cat": "vocabulary",
     "def": "delay cause: essential roadworks"
-  },
-  {
-    "n": 4753,
-    "q": "The published notice, subject to the arrangements stated, reads as follows.\n\nVOLUNTEER PROGRAMME\nThe local project runs for half a working day, inclusive of the preliminary determination. New volunteers meet at the art gallery welcome desk on the 22nd of September before their first session.\n\nA prospective volunteer asks about the commitment.\n\nHow long does the volunteer programme last?",
-    "opts": [
-      "two consecutive evidentiary sessions",
-      "half a working day, inclusive of the preliminary determination",
-      "an initial three-month period, without presumption of renewal",
-      "one and a half working days, without prejudice to extension"
-    ],
-    "correct": 1,
-    "kw": "half a working day, inclusive of the preliminary determination",
-    "logic": "إعلان برنامج التطوع بيقول إن المشروع المحلي مدته \"half a working day, inclusive of the preliminary determination\"، فالإجابة الصح هي half a working day, inclusive of the preliminary determination.",
-    "category": "Reading Comprehension",
-    "difficulty": "Hard",
-    "cat": "grammar",
-    "def": "programme duration: half a working day, inclusive of the preliminary determination"
   },
   {
     "n": 4754,
@@ -78639,23 +77925,6 @@ const rawQuestionsData = [
     "difficulty": "Easy",
     "cat": "grammar",
     "def": "programme duration: one fortnight"
-  },
-  {
-    "n": 4756,
-    "q": "The formal notice records the following arrangements.\n\nVOLUNTEER PROGRAMME\nThe local project runs for one and a half working days, inclusive of review. New volunteers meet at the leisure centre front desk on the 3rd of April before their first session.\n\nA prospective volunteer asks about the commitment.\n\nHow long does the volunteer programme last?",
-    "opts": [
-      "one and a half working days, inclusive of review",
-      "half a working day, including the preliminary briefing",
-      "five business days from formal authorisation",
-      "one full academic term"
-    ],
-    "correct": 0,
-    "kw": "one and a half working days, inclusive of review",
-    "logic": "إعلان برنامج التطوع بيقول إن المشروع المحلي مدته \"one and a half working days, inclusive of review\"، فالإجابة الصح هي one and a half working days, inclusive of review.",
-    "category": "Reading Comprehension",
-    "difficulty": "Hard",
-    "cat": "grammar",
-    "def": "programme duration: one and a half working days, inclusive of review"
   },
   {
     "n": 4757,
@@ -78726,210 +77995,6 @@ const rawQuestionsData = [
     "def": "programme duration: four weeks in total"
   },
   {
-    "n": 4761,
-    "q": "Read the notice.\n\nVOLUNTEER PROGRAMME\nThe local project runs for half an hour. New volunteers meet at the language class on Sunday before their first session.\n\nA prospective volunteer asks about the commitment.\n\nHow long does the volunteer programme last?",
-    "opts": [
-      "half an hour",
-      "three days",
-      "four weeks",
-      "one month"
-    ],
-    "correct": 0,
-    "kw": "half an hour",
-    "logic": "إعلان برنامج التطوع بيقول إن المشروع المحلي مدته \"half an hour\"، فالإجابة الصح هي half an hour.",
-    "category": "Reading Comprehension",
-    "difficulty": "Easy",
-    "cat": "grammar",
-    "def": "programme duration: half an hour"
-  },
-  {
-    "n": 4762,
-    "q": "The published notice, subject to the arrangements stated, reads as follows.\n\nVOLUNTEER PROGRAMME\nThe local project runs for one and a half working days, without prejudice to extension. New volunteers meet at the station information office on the 19th of May before their first session.\n\nA prospective volunteer asks about the commitment.\n\nHow long does the volunteer programme last?",
-    "opts": [
-      "an initial three-month period, without presumption of renewal",
-      "one and a half working days, without prejudice to extension",
-      "five business days from the date of authorisation",
-      "one academic term, absent a contrary determination"
-    ],
-    "correct": 1,
-    "kw": "one and a half working days, without prejudice to extension",
-    "logic": "إعلان برنامج التطوع بيقول إن المشروع المحلي مدته \"one and a half working days, without prejudice to extension\"، فالإجابة الصح هي one and a half working days, without prejudice to extension.",
-    "category": "Reading Comprehension",
-    "difficulty": "Hard",
-    "cat": "grammar",
-    "def": "programme duration: one and a half working days, without prejudice to extension"
-  },
-  {
-    "n": 4763,
-    "q": "The organisation circulated the following service update.\n\nVOLUNTEER PROGRAMME\nThe local project runs for two nights, with an optional extension. New volunteers meet at the public consultation venue on Saturday during public hours before their first session.\n\nA prospective volunteer asks about the commitment.\n\nHow long does the volunteer programme last?",
-    "opts": [
-      "two consecutive sessions",
-      "two nights, with an optional extension",
-      "an initial three-month period",
-      "one and a half working days"
-    ],
-    "correct": 1,
-    "kw": "two nights, with an optional extension",
-    "logic": "إعلان برنامج التطوع بيقول إن المشروع المحلي مدته \"two nights, with an optional extension\"، فالإجابة الصح هي two nights, with an optional extension.",
-    "category": "Reading Comprehension",
-    "difficulty": "Medium",
-    "cat": "grammar",
-    "def": "programme duration: two nights, with an optional extension"
-  },
-  {
-    "n": 4764,
-    "q": "Read the message and notice.\n\nVOLUNTEER PROGRAMME\nThe local project runs for two nights. New volunteers meet at the health clinic on Saturday evening before their first session.\n\nA prospective volunteer asks about the commitment.\n\nHow long does the volunteer programme last?",
-    "opts": [
-      "five working days",
-      "one full week",
-      "three months",
-      "two nights"
-    ],
-    "correct": 3,
-    "kw": "two nights",
-    "logic": "إعلان برنامج التطوع بيقول إن المشروع المحلي مدته \"two nights\"، فالإجابة الصح هي two nights.",
-    "category": "Reading Comprehension",
-    "difficulty": "Easy",
-    "cat": "grammar",
-    "def": "programme duration: two nights"
-  },
-  {
-    "n": 4765,
-    "q": "The published notice, subject to the arrangements stated, reads as follows.\n\nEXHIBITION NOTE\nThe museum’s main display features a redacted evidentiary dossier. It is housed at the international standards harmonisation group and open on Thursday morning; the next guided tour begins at nine twenty.\n\nA visitor asks what the museum’s main display features.\n\nWhat is the main display about?",
-    "opts": [
-      "a restored archival folio",
-      "a specialist terminology lexicon",
-      "a redacted evidentiary dossier",
-      "an authenticated protocol binder"
-    ],
-    "correct": 2,
-    "kw": "a redacted evidentiary dossier",
-    "logic": "ملاحظة المعرض (Exhibition Note) بتوضح إن العرض الأساسي في المتحف بيدور حول \"a redacted evidentiary dossier\"، عشان كدا الإجابة الصح هي a redacted evidentiary dossier.",
-    "category": "Reading Comprehension",
-    "difficulty": "Hard",
-    "cat": "vocabulary",
-    "def": "main exhibit: a redacted evidentiary dossier"
-  },
-  {
-    "n": 4766,
-    "q": "The following practical updates have been shared.\n\nEXHIBITION NOTE\nThe museum’s main display features a local walking-tour map. It is housed at a volunteer organisation and open on Tuesday afternoon; the next guided tour begins just before half past ten.\n\nA visitor asks what the museum’s main display features.\n\nWhat is the main display about?",
-    "opts": [
-      "a second-hand bicycle",
-      "a local walking-tour map",
-      "a customer feedback form",
-      "a set of lecture notes"
-    ],
-    "correct": 1,
-    "kw": "a local walking-tour map",
-    "logic": "features معناها بيعرض/فيه، والنص بيقول \"The museum’s main display features a local walking-tour map\" يعني ده اللي المعرض الأساسي بيعرضه. فالإجابة هي a local walking-tour map.",
-    "category": "Reading Comprehension",
-    "difficulty": "Medium",
-    "cat": "vocabulary",
-    "def": "main exhibit: a local walking-tour map"
-  },
-  {
-    "n": 4767,
-    "q": "Read the message and notice.\n\nEXHIBITION NOTE\nThe museum’s main display features a concert programme. It is housed at the central square and open on the 22nd of July; the next guided tour begins at ten fifteen.\n\nA visitor asks what the museum’s main display features.\n\nWhat is the main display about?",
-    "opts": [
-      "a concert programme",
-      "a return ticket",
-      "a travel guide",
-      "a pair of trainers"
-    ],
-    "correct": 0,
-    "kw": "a concert programme",
-    "logic": "features معناها بيعرض/فيه، والنص بيقول \"The museum’s main display features a concert programme\" يعني ده اللي المعرض الأساسي بيعرضه. فالإجابة هي a concert programme.",
-    "category": "Reading Comprehension",
-    "difficulty": "Easy",
-    "cat": "vocabulary",
-    "def": "main exhibit: a concert programme"
-  },
-  {
-    "n": 4768,
-    "q": "The published notice, subject to the arrangements stated, reads as follows.\n\nEXHIBITION NOTE\nThe museum’s main display features an authenticated protocol binder. It is housed at the sports centre reception area and open on Saturday morning; the next guided tour begins at ten minutes past nine.\n\nA visitor asks what the museum’s main display features.\n\nWhat is the main display about?",
-    "opts": [
-      "a bound consultation transcript",
-      "a provenance-research catalogue",
-      "an authenticated protocol binder",
-      "an annotated constitutional commentary"
-    ],
-    "correct": 2,
-    "kw": "an authenticated protocol binder",
-    "logic": "ملاحظة المعرض (Exhibition Note) بتوضح إن العرض الأساسي في المتحف بيدور حول \"an authenticated protocol binder\"، عشان كدا الإجابة الصح هي an authenticated protocol binder.",
-    "category": "Reading Comprehension",
-    "difficulty": "Hard",
-    "cat": "vocabulary",
-    "def": "main exhibit: an authenticated protocol binder"
-  },
-  {
-    "n": 4769,
-    "q": "The organisation circulated the following service update.\n\nEXHIBITION NOTE\nThe museum’s main display features an independent evaluation summary. It is housed at the professional development institute and open on the third week of June; the next guided tour begins late in the morning.\n\nA visitor asks what the museum’s main display features.\n\nWhat is the main display about?",
-    "opts": [
-      "an independent evaluation summary",
-      "a temporary project assignment",
-      "an updated safety assessment",
-      "a collaborative research agreement"
-    ],
-    "correct": 0,
-    "kw": "an independent evaluation summary",
-    "logic": "features معناها بيعرض/فيه، والنص بيقول \"The museum’s main display features an independent evaluation summary\" يعني ده اللي المعرض الأساسي بيعرضه. فالإجابة هي an independent evaluation summary.",
-    "category": "Reading Comprehension",
-    "difficulty": "Medium",
-    "cat": "vocabulary",
-    "def": "main exhibit: an independent evaluation summary"
-  },
-  {
-    "n": 4770,
-    "q": "Read the notice.\n\nEXHIBITION NOTE\nThe museum’s main display features a library card. It is housed at the sports centre and open on Thursday; the next guided tour begins at seven fifteen.\n\nA visitor asks what the museum’s main display features.\n\nWhat is the main display about?",
-    "opts": [
-      "a camera",
-      "a student ID",
-      "a notebook",
-      "a library card"
-    ],
-    "correct": 3,
-    "kw": "a library card",
-    "logic": "ملاحظة المعرض (Exhibition Note) بتوضح إن العرض الأساسي في المتحف بيدور حول \"a library card\"، عشان كدا الإجابة الصح هي a library card.",
-    "category": "Reading Comprehension",
-    "difficulty": "Easy",
-    "cat": "vocabulary",
-    "def": "main exhibit: a library card"
-  },
-  {
-    "n": 4771,
-    "q": "The formal notice records the following arrangements.\n\nEXHIBITION NOTE\nThe museum’s main display features a cross-disciplinary grant dossier. It is housed at the cross-sector innovation centre and open on Friday evening; the next guided tour begins at eight forty-five.\n\nA visitor asks what the museum’s main display features.\n\nWhat is the main display about?",
-    "opts": [
-      "a fieldwork handbook",
-      "a cross-disciplinary grant dossier",
-      "a peer-reviewed evaluation report",
-      "a provisional governance framework"
-    ],
-    "correct": 1,
-    "kw": "a cross-disciplinary grant dossier",
-    "logic": "ملاحظة المعرض (Exhibition Note) بتوضح إن العرض الأساسي في المتحف بيدور حول \"a cross-disciplinary grant dossier\"، عشان كدا الإجابة الصح هي a cross-disciplinary grant dossier.",
-    "category": "Reading Comprehension",
-    "difficulty": "Hard",
-    "cat": "vocabulary",
-    "def": "main exhibit: a cross-disciplinary grant dossier"
-  },
-  {
-    "n": 4772,
-    "q": "The following practical updates have been shared.\n\nEXHIBITION NOTE\nThe museum’s main display features a second-hand bicycle. It is housed at the central railway station and open on the final Friday in July; the next guided tour begins at twenty-five to five.\n\nA visitor asks what the museum’s main display features.\n\nWhat is the main display about?",
-    "opts": [
-      "a detailed exhibition guide",
-      "a second-hand bicycle",
-      "a revised travel itinerary",
-      "a membership application"
-    ],
-    "correct": 1,
-    "kw": "a second-hand bicycle",
-    "logic": "features معناها بيعرض/فيه، والنص بيقول \"The museum’s main display features a second-hand bicycle\" يعني ده اللي المعرض الأساسي بيعرضه. فالإجابة هي a second-hand bicycle.",
-    "category": "Reading Comprehension",
-    "difficulty": "Medium",
-    "cat": "vocabulary",
-    "def": "main exhibit: a second-hand bicycle"
-  },
-  {
     "n": 4773,
     "q": "Read the notice.\n\nEXHIBITION NOTE\nThe museum’s main display features a notebook. It is housed at the museum and open on the 4th of May; the next guided tour begins at quarter past three.\n\nA visitor asks what the museum’s main display features.\n\nWhat is the main display about?",
     "opts": [
@@ -78945,57 +78010,6 @@ const rawQuestionsData = [
     "difficulty": "Easy",
     "cat": "vocabulary",
     "def": "main exhibit: a notebook"
-  },
-  {
-    "n": 4774,
-    "q": "The formal notice records the following arrangements.\n\nEXHIBITION NOTE\nThe museum’s main display features a peer-reviewed evaluation report. It is housed at the cross-sector innovation centre and open on Thursday morning; the next guided tour begins at five thirty-five.\n\nA visitor asks what the museum’s main display features.\n\nWhat is the main display about?",
-    "opts": [
-      "a cross-disciplinary grant dossier",
-      "an annotated literature review",
-      "a set of historical photographs",
-      "a peer-reviewed evaluation report"
-    ],
-    "correct": 3,
-    "kw": "a peer-reviewed evaluation report",
-    "logic": "ملاحظة المعرض (Exhibition Note) بتوضح إن العرض الأساسي في المتحف بيدور حول \"a peer-reviewed evaluation report\"، عشان كدا الإجابة الصح هي a peer-reviewed evaluation report.",
-    "category": "Reading Comprehension",
-    "difficulty": "Hard",
-    "cat": "vocabulary",
-    "def": "main exhibit: a peer-reviewed evaluation report"
-  },
-  {
-    "n": 4775,
-    "q": "The organisation circulated the following service update.\n\nEXHIBITION NOTE\nThe museum’s main display features a collaborative research agreement. It is housed at the professional development institute and open on the final working day in July; the next guided tour begins late in the morning.\n\nA visitor asks what the museum’s main display features.\n\nWhat is the main display about?",
-    "opts": [
-      "a specialist training placement",
-      "an independent evaluation summary",
-      "a collaborative research agreement",
-      "the quarterly performance report"
-    ],
-    "correct": 2,
-    "kw": "a collaborative research agreement",
-    "logic": "features معناها بيعرض/فيه، والنص بيقول \"The museum’s main display features a collaborative research agreement\" يعني ده اللي المعرض الأساسي بيعرضه. فالإجابة هي a collaborative research agreement.",
-    "category": "Reading Comprehension",
-    "difficulty": "Medium",
-    "cat": "vocabulary",
-    "def": "main exhibit: a collaborative research agreement"
-  },
-  {
-    "n": 4776,
-    "q": "Read the notice.\n\nEXHIBITION NOTE\nThe museum’s main display features a map. It is housed at the sports centre and open on Sunday; the next guided tour begins at seven fifteen.\n\nA visitor asks what the museum’s main display features.\n\nWhat is the main display about?",
-    "opts": [
-      "a notebook",
-      "a map",
-      "a camera",
-      "a student ID"
-    ],
-    "correct": 1,
-    "kw": "a map",
-    "logic": "features معناها بيعرض/فيه، والنص بيقول \"The museum’s main display features a map\" يعني ده اللي المعرض الأساسي بيعرضه. فالإجابة هي a map.",
-    "category": "Reading Comprehension",
-    "difficulty": "Easy",
-    "cat": "vocabulary",
-    "def": "main exhibit: a map"
   },
   {
     "n": 4777,
@@ -79015,23 +78029,6 @@ const rawQuestionsData = [
     "def": "required item: a set of historical photographs"
   },
   {
-    "n": 4778,
-    "q": "The organisation circulated the following service update.\n\nA message to Edward: “Your class is on Tuesday after the site visit shortly after half past ten. Please bring a collaborative research agreement; the tutor will provide the rest.”\n\nEdward is preparing for class.\n\nWhat is the student asked to bring?",
-    "opts": [
-      "a preliminary research proposal",
-      "a revised funding application",
-      "a collaborative research agreement",
-      "a detailed restoration plan"
-    ],
-    "correct": 2,
-    "kw": "a collaborative research agreement",
-    "logic": "الرسالة بتقول \"Please bring a collaborative research agreement; the tutor will provide the rest\": bring معناها تجيب معاك، والمدرس (the tutor) هيوفر باقي الحاجات. فالإجابة هي a collaborative research agreement.",
-    "category": "Reading Comprehension",
-    "difficulty": "Medium",
-    "cat": "vocabulary",
-    "def": "required item: a collaborative research agreement"
-  },
-  {
     "n": 4779,
     "q": "Read the message and notice.\n\nA message to Mariam: “Your class is on Sunday morning at eleven thirty. Please bring a concert programme; the tutor will provide the rest.”\n\nMariam is preparing for class.\n\nWhat is the student asked to bring?",
     "opts": [
@@ -79049,40 +78046,6 @@ const rawQuestionsData = [
     "def": "required item: a concert programme"
   },
   {
-    "n": 4780,
-    "q": "The published notice, subject to the arrangements stated, reads as follows.\n\nA message to Dr Yasmin Qureshi: “Your class is on Friday morning at ten minutes past nine. Please bring a redacted evidentiary dossier; the tutor will provide the rest.”\n\nDr Yasmin Qureshi is preparing for class.\n\nWhat is the student asked to bring?",
-    "opts": [
-      "an authenticated protocol binder",
-      "a restored archival folio",
-      "a redacted evidentiary dossier",
-      "a peer-reviewed monograph"
-    ],
-    "correct": 2,
-    "kw": "a redacted evidentiary dossier",
-    "logic": "في الرسالة مكتوب باين \"Please bring a redacted evidentiary dossier\" يعني مطلوب من الطالب يجيب معاه \"a redacted evidentiary dossier\" والمدرس هيوفر الباقي، فالإجابة الصح هي a redacted evidentiary dossier.",
-    "category": "Reading Comprehension",
-    "difficulty": "Hard",
-    "cat": "vocabulary",
-    "def": "required item: a redacted evidentiary dossier"
-  },
-  {
-    "n": 4781,
-    "q": "The following practical updates have been shared.\n\nA message to Samir: “Your class is on Thursday before noon shortly after three. Please bring a local walking-tour map; the tutor will provide the rest.”\n\nSamir is preparing for class.\n\nWhat is the student asked to bring?",
-    "opts": [
-      "a customer feedback form",
-      "a local walking-tour map",
-      "a replacement access card",
-      "a place on the weekend workshop"
-    ],
-    "correct": 1,
-    "kw": "a local walking-tour map",
-    "logic": "في الرسالة مكتوب باين \"Please bring a local walking-tour map\" يعني مطلوب من الطالب يجيب معاه \"a local walking-tour map\" والمدرس هيوفر الباقي، فالإجابة الصح هي a local walking-tour map.",
-    "category": "Reading Comprehension",
-    "difficulty": "Medium",
-    "cat": "vocabulary",
-    "def": "required item: a local walking-tour map"
-  },
-  {
     "n": 4782,
     "q": "Read the notice.\n\nA message to Nour: “Your class is on Monday at two o’clock. Please bring a library card; the tutor will provide the rest.”\n\nNour is preparing for class.\n\nWhat is the student asked to bring?",
     "opts": [
@@ -79098,74 +78061,6 @@ const rawQuestionsData = [
     "difficulty": "Easy",
     "cat": "vocabulary",
     "def": "required item: a library card"
-  },
-  {
-    "n": 4783,
-    "q": "The formal notice records the following arrangements.\n\nA message to Dr Ibrahim: “Your class is on Thursday evening at eleven fifty-five. Please bring a fieldwork handbook; the tutor will provide the rest.”\n\nDr Ibrahim is preparing for class.\n\nWhat is the student asked to bring?",
-    "opts": [
-      "an annotated literature review",
-      "a fieldwork handbook",
-      "a signed ethics-review form",
-      "a cross-disciplinary grant dossier"
-    ],
-    "correct": 1,
-    "kw": "a fieldwork handbook",
-    "logic": "في الرسالة مكتوب باين \"Please bring a fieldwork handbook\" يعني مطلوب من الطالب يجيب معاه \"a fieldwork handbook\" والمدرس هيوفر الباقي، فالإجابة الصح هي a fieldwork handbook.",
-    "category": "Reading Comprehension",
-    "difficulty": "Hard",
-    "cat": "vocabulary",
-    "def": "required item: a fieldwork handbook"
-  },
-  {
-    "n": 4784,
-    "q": "The organisation circulated the following service update.\n\nA message to Mariam: “Your class is on the third week of June shortly after half past ten. Please bring a temporary project assignment; the tutor will provide the rest.”\n\nMariam is preparing for class.\n\nWhat is the student asked to bring?",
-    "opts": [
-      "a temporary project assignment",
-      "a collaborative research agreement",
-      "a detailed restoration plan",
-      "a preliminary research proposal"
-    ],
-    "correct": 0,
-    "kw": "a temporary project assignment",
-    "logic": "الرسالة بتقول \"Please bring a temporary project assignment; the tutor will provide the rest\": bring معناها تجيب معاك، والمدرس (the tutor) هيوفر باقي الحاجات. فالإجابة هي a temporary project assignment.",
-    "category": "Reading Comprehension",
-    "difficulty": "Medium",
-    "cat": "vocabulary",
-    "def": "required item: a temporary project assignment"
-  },
-  {
-    "n": 4785,
-    "q": "Read the message and notice.\n\nA message to Salma: “Your class is on Friday afternoon at eleven thirty. Please bring a return ticket; the tutor will provide the rest.”\n\nSalma is preparing for class.\n\nWhat is the student asked to bring?",
-    "opts": [
-      "a camera battery",
-      "a travel guide",
-      "a return ticket",
-      "a concert programme"
-    ],
-    "correct": 2,
-    "kw": "a return ticket",
-    "logic": "في الرسالة مكتوب باين \"Please bring a return ticket\" يعني مطلوب من الطالب يجيب معاه \"a return ticket\" والمدرس هيوفر الباقي، فالإجابة الصح هي a return ticket.",
-    "category": "Reading Comprehension",
-    "difficulty": "Easy",
-    "cat": "vocabulary",
-    "def": "required item: a return ticket"
-  },
-  {
-    "n": 4786,
-    "q": "The formal notice records the following arrangements.\n\nA message to Andrew Clarke: “Your class is on Tuesday afternoon at nine twenty. Please bring a peer-reviewed evaluation report; the tutor will provide the rest.”\n\nAndrew Clarke is preparing for class.\n\nWhat is the student asked to bring?",
-    "opts": [
-      "an archival research catalogue",
-      "the revised laboratory protocol",
-      "a signed ethics-review form",
-      "a peer-reviewed evaluation report"
-    ],
-    "correct": 3,
-    "kw": "a peer-reviewed evaluation report",
-    "logic": "في الرسالة مكتوب باين \"Please bring a peer-reviewed evaluation report\" يعني مطلوب من الطالب يجيب معاه \"a peer-reviewed evaluation report\" والمدرس هيوفر الباقي، فالإجابة الصح هي a peer-reviewed evaluation report.",
-    "category": "Reading Comprehension",
-    "difficulty": "Hard",
-    "cat": "vocabulary",
-    "def": "required item: a peer-reviewed evaluation report"
   },
   {
     "n": 4787,
@@ -79200,23 +78095,6 @@ const rawQuestionsData = [
     "difficulty": "Easy",
     "cat": "vocabulary",
     "def": "required item: a notebook"
-  },
-  {
-    "n": 4789,
-    "q": "The published notice, subject to the arrangements stated, reads as follows.\n\nLIBRARY UPDATE\nBooks cannot be returned at the front desk on Monday morning. Please take them to the centre for advanced sociolinguistic inquiry. The reading rooms remain open.\n\nA visitor wants to return a book on Monday morning.\n\nWhere should the books be returned?",
-    "opts": [
-      "the parliamentary scrutiny subcommittee",
-      "the interdisciplinary policy synthesis unit",
-      "the commission for institutional accountability",
-      "the centre for advanced sociolinguistic inquiry"
-    ],
-    "correct": 3,
-    "kw": "the centre for advanced sociolinguistic inquiry",
-    "logic": "الإشعار بيقول إن الكتب مش هتتستلم عند مكتب الاستقبال (front desk) والمطلوب تسليمها في \"the centre for advanced sociolinguistic inquiry\"، عشان كدا الإجابة الصح هي the centre for advanced sociolinguistic inquiry.",
-    "category": "Reading Comprehension",
-    "difficulty": "Hard",
-    "cat": "vocabulary",
-    "def": "return location: the centre for advanced sociolinguistic inquiry"
   },
   {
     "n": 4790,
@@ -79270,159 +78148,6 @@ const rawQuestionsData = [
     "def": "return location: the central library reading room"
   },
   {
-    "n": 4793,
-    "q": "The following practical updates have been shared.\n\nLIBRARY UPDATE\nBooks cannot be returned at the front desk on Wednesday evening. Please take them to the riverside conference hall. The reading rooms remain open.\n\nA visitor wants to return a book on Wednesday evening.\n\nWhere should the books be returned?",
-    "opts": [
-      "the riverside conference hall",
-      "a family-run restaurant",
-      "the university sports club",
-      "the historic quarter"
-    ],
-    "correct": 0,
-    "kw": "the riverside conference hall",
-    "logic": "الإشعار بيمنع تسليم الكتب عند الـ front desk، وبعدها بيقول \"Please take them to the riverside conference hall\" (take them to = وديها لـ). فالإجابة هي the riverside conference hall.",
-    "category": "Reading Comprehension",
-    "difficulty": "Medium",
-    "cat": "vocabulary",
-    "def": "return location: the riverside conference hall"
-  },
-  {
-    "n": 4794,
-    "q": "Read the message and notice.\n\nLIBRARY UPDATE\nBooks cannot be returned at the front desk on Tuesday afternoon. Please take them to the railway booking office. The reading rooms remain open.\n\nA visitor wants to return a book on Tuesday afternoon.\n\nWhere should the books be returned?",
-    "opts": [
-      "the main post office",
-      "the railway booking office",
-      "the indoor sports centre",
-      "the local history museum"
-    ],
-    "correct": 1,
-    "kw": "the railway booking office",
-    "logic": "الإشعار بيمنع تسليم الكتب عند الـ front desk، وبعدها بيقول \"Please take them to the railway booking office\" (take them to = وديها لـ). فالإجابة هي the railway booking office.",
-    "category": "Reading Comprehension",
-    "difficulty": "Easy",
-    "cat": "vocabulary",
-    "def": "return location: the railway booking office"
-  },
-  {
-    "n": 4795,
-    "q": "The published notice, subject to the arrangements stated, reads as follows.\n\nLIBRARY UPDATE\nBooks cannot be returned at the front desk on Monday evening. Please take them to the multinational regulatory review panel. The reading rooms remain open.\n\nA visitor wants to return a book on Monday evening.\n\nWhere should the books be returned?",
-    "opts": [
-      "the commission for institutional accountability",
-      "the multinational regulatory review panel",
-      "the parliamentary scrutiny subcommittee",
-      "the interdisciplinary policy synthesis unit"
-    ],
-    "correct": 1,
-    "kw": "the multinational regulatory review panel",
-    "logic": "الإشعار بيقول إن الكتب مش هتتستلم عند مكتب الاستقبال (front desk) والمطلوب تسليمها في \"the multinational regulatory review panel\"، عشان كدا الإجابة الصح هي the multinational regulatory review panel.",
-    "category": "Reading Comprehension",
-    "difficulty": "Hard",
-    "cat": "vocabulary",
-    "def": "return location: the multinational regulatory review panel"
-  },
-  {
-    "n": 4796,
-    "q": "The organisation circulated the following service update.\n\nLIBRARY UPDATE\nBooks cannot be returned at the front desk on the 10th of May. Please take them to the regional transport authority. The reading rooms remain open.\n\nA visitor wants to return a book on the 10th of May.\n\nWhere should the books be returned?",
-    "opts": [
-      "the public consultation venue",
-      "the scientific conference centre",
-      "the urban sustainability forum",
-      "the regional transport authority"
-    ],
-    "correct": 3,
-    "kw": "the regional transport authority",
-    "logic": "الإشعار بيمنع تسليم الكتب عند الـ front desk، وبعدها بيقول \"Please take them to the regional transport authority\" (take them to = وديها لـ). فالإجابة هي the regional transport authority.",
-    "category": "Reading Comprehension",
-    "difficulty": "Medium",
-    "cat": "vocabulary",
-    "def": "return location: the regional transport authority"
-  },
-  {
-    "n": 4797,
-    "q": "Read the message and notice.\n\nLIBRARY UPDATE\nBooks cannot be returned at the front desk on the 6th of May. Please take them to the indoor sports centre. The reading rooms remain open.\n\nA visitor wants to return a book on the 6th of May.\n\nWhere should the books be returned?",
-    "opts": [
-      "the riverside café",
-      "the indoor sports centre",
-      "the central square",
-      "the health clinic"
-    ],
-    "correct": 1,
-    "kw": "the indoor sports centre",
-    "logic": "الإشعار بيقول إن الكتب مش هتتستلم عند مكتب الاستقبال (front desk) والمطلوب تسليمها في \"the indoor sports centre\"، عشان كدا الإجابة الصح هي the indoor sports centre.",
-    "category": "Reading Comprehension",
-    "difficulty": "Easy",
-    "cat": "vocabulary",
-    "def": "return location: the indoor sports centre"
-  },
-  {
-    "n": 4798,
-    "q": "The formal notice records the following arrangements.\n\nLIBRARY UPDATE\nBooks cannot be returned at the front desk on Tuesday afternoon. Please take them to the regional environmental assessment panel. The reading rooms remain open.\n\nA visitor wants to return a book on Tuesday afternoon.\n\nWhere should the books be returned?",
-    "opts": [
-      "the interdisciplinary research consortium",
-      "the university archival collection",
-      "the regional environmental assessment panel",
-      "the institute for comparative policy"
-    ],
-    "correct": 2,
-    "kw": "the regional environmental assessment panel",
-    "logic": "الإشعار بيقول إن الكتب مش هتتستلم عند مكتب الاستقبال (front desk) والمطلوب تسليمها في \"the regional environmental assessment panel\"، عشان كدا الإجابة الصح هي the regional environmental assessment panel.",
-    "category": "Reading Comprehension",
-    "difficulty": "Hard",
-    "cat": "vocabulary",
-    "def": "return location: the regional environmental assessment panel"
-  },
-  {
-    "n": 4799,
-    "q": "The following practical updates have been shared.\n\nLIBRARY UPDATE\nBooks cannot be returned at the front desk on Friday after work. Please take them to a family-run restaurant. The reading rooms remain open.\n\nA visitor wants to return a book on Friday after work.\n\nWhere should the books be returned?",
-    "opts": [
-      "a family-run restaurant",
-      "the central railway station",
-      "a volunteer organisation",
-      "the public exhibition space"
-    ],
-    "correct": 0,
-    "kw": "a family-run restaurant",
-    "logic": "الإشعار بيقول إن الكتب مش هتتستلم عند مكتب الاستقبال (front desk) والمطلوب تسليمها في \"a family-run restaurant\"، عشان كدا الإجابة الصح هي a family-run restaurant.",
-    "category": "Reading Comprehension",
-    "difficulty": "Medium",
-    "cat": "vocabulary",
-    "def": "return location: a family-run restaurant"
-  },
-  {
-    "n": 4800,
-    "q": "Read the notice.\n\nLIBRARY UPDATE\nBooks cannot be returned at the front desk on Thursday. Please take them to the school hall. The reading rooms remain open.\n\nA visitor wants to return a book on Thursday.\n\nWhere should the books be returned?",
-    "opts": [
-      "the school hall",
-      "the sports centre",
-      "the language class",
-      "the train platform"
-    ],
-    "correct": 0,
-    "kw": "the school hall",
-    "logic": "الإشعار بيقول إن الكتب مش هتتستلم عند مكتب الاستقبال (front desk) والمطلوب تسليمها في \"the school hall\"، عشان كدا الإجابة الصح هي the school hall.",
-    "category": "Reading Comprehension",
-    "difficulty": "Easy",
-    "cat": "vocabulary",
-    "def": "return location: the school hall"
-  },
-  {
-    "n": 4801,
-    "q": "The formal notice records the following arrangements.\n\nNOTICE FOR CUSTOMERS\nDr Patel: “The café opens at eight forty-five on Thursday afternoon. The kitchen opens thirty minutes later.”\n\nDr Patel checks the opening notice.\n\nAt what time does the café open?",
-    "opts": [
-      "ten minutes past nine",
-      "a quarter to eleven",
-      "twenty-five past seven",
-      "eight forty-five"
-    ],
-    "correct": 3,
-    "kw": "eight forty-five",
-    "logic": "لو بصينا في الإشعار (Notice)، هنلاقي إن الكافيه بيفتح الساعة \"eight forty-five\"، أما المطبخ فبيفتح بعده بنص ساعة، عشان كدا الإجابة الصح هي eight forty-five.",
-    "category": "Reading Comprehension",
-    "difficulty": "Hard",
-    "cat": "grammar",
-    "def": "opening time: eight forty-five"
-  },
-  {
     "n": 4802,
     "q": "The following practical updates have been shared.\n\nNOTICE FOR CUSTOMERS\nAya: “The café opens shortly after eight on the 16th of June. The kitchen opens thirty minutes later.”\n\nAya checks the opening notice.\n\nAt what time does the café open?",
     "opts": [
@@ -79455,23 +78180,6 @@ const rawQuestionsData = [
     "difficulty": "Easy",
     "cat": "grammar",
     "def": "opening time: quarter past eight"
-  },
-  {
-    "n": 4804,
-    "q": "The formal notice records the following arrangements.\n\nNOTICE FOR CUSTOMERS\nDr Patel: “The café opens at four fifteen on Monday morning. The kitchen opens thirty minutes later.”\n\nDr Patel checks the opening notice.\n\nAt what time does the café open?",
-    "opts": [
-      "six fifty",
-      "eight twenty-five",
-      "three forty",
-      "four fifteen"
-    ],
-    "correct": 3,
-    "kw": "four fifteen",
-    "logic": "لو بصينا في الإشعار (Notice)، هنلاقي إن الكافيه بيفتح الساعة \"four fifteen\"، أما المطبخ فبيفتح بعده بنص ساعة، عشان كدا الإجابة الصح هي four fifteen.",
-    "category": "Reading Comprehension",
-    "difficulty": "Hard",
-    "cat": "grammar",
-    "def": "opening time: four fifteen"
   },
   {
     "n": 4805,
@@ -79525,23 +78233,6 @@ const rawQuestionsData = [
     "def": "opening time: a quarter to eight"
   },
   {
-    "n": 4808,
-    "q": "The following practical updates have been shared.\n\nNOTICE FOR CUSTOMERS\nSamir: “The café opens around midday on Tuesday afternoon. The kitchen opens thirty minutes later.”\n\nSamir checks the opening notice.\n\nAt what time does the café open?",
-    "opts": [
-      "twenty-five past nine",
-      "just before eleven",
-      "twenty to two",
-      "around midday"
-    ],
-    "correct": 3,
-    "kw": "around midday",
-    "logic": "السؤال عن ميعاد فتح الكافيه. النص بيقول \"The café opens around midday on Tuesday afternoon\"، والمطبخ بيفتح بعده بنص ساعة (thirty minutes later) فده ميعاد تاني مش المطلوب. فالإجابة هي around midday.",
-    "category": "Reading Comprehension",
-    "difficulty": "Medium",
-    "cat": "grammar",
-    "def": "opening time: around midday"
-  },
-  {
     "n": 4809,
     "q": "Read the message and notice.\n\nNOTICE FOR CUSTOMERS\nMaya: “The café opens just after lunch on Monday. The kitchen opens thirty minutes later.”\n\nMaya checks the opening notice.\n\nAt what time does the café open?",
     "opts": [
@@ -79557,23 +78248,6 @@ const rawQuestionsData = [
     "difficulty": "Easy",
     "cat": "grammar",
     "def": "opening time: just after lunch"
-  },
-  {
-    "n": 4810,
-    "q": "The published notice, subject to the arrangements stated, reads as follows.\n\nNOTICE FOR CUSTOMERS\nProfessor Samuel Okafor: “The café opens at five past twelve on Sunday afternoon. The kitchen opens thirty minutes later.”\n\nProfessor Samuel Okafor checks the opening notice.\n\nAt what time does the café open?",
-    "opts": [
-      "half past eight",
-      "twenty-five to three",
-      "five past twelve",
-      "ten minutes to five"
-    ],
-    "correct": 2,
-    "kw": "five past twelve",
-    "logic": "لو بصينا في الإشعار (Notice)، هنلاقي إن الكافيه بيفتح الساعة \"five past twelve\"، أما المطبخ فبيفتح بعده بنص ساعة، عشان كدا الإجابة الصح هي five past twelve.",
-    "category": "Reading Comprehension",
-    "difficulty": "Hard",
-    "cat": "grammar",
-    "def": "opening time: five past twelve"
   },
   {
     "n": 4811,
@@ -79625,23 +78299,6 @@ const rawQuestionsData = [
     "difficulty": "Hard",
     "cat": "grammar",
     "def": "rescheduled day: Wednesday morning"
-  },
-  {
-    "n": 4814,
-    "q": "The following practical updates have been shared.\n\nCOURSE NOTICE\nThe class has moved to Monday morning because of a revised class timetable. The lesson still begins at twenty to two, and enrolled students need not register again.\n\nAn enrolled student checks the revised schedule.\n\nOn which day has the class been rescheduled?",
-    "opts": [
-      "late Tuesday afternoon",
-      "Monday morning",
-      "the 16th of June",
-      "the final Friday in July"
-    ],
-    "correct": 1,
-    "kw": "Monday morning",
-    "logic": "moved to معناها اتنقل لـ، والنص بيقول \"The class has moved to Monday morning because of a revised class timetable\"، وميعاد بداية الحصة لسه زي ما هو (still begins). فالإجابة هي Monday morning.",
-    "category": "Reading Comprehension",
-    "difficulty": "Medium",
-    "cat": "grammar",
-    "def": "rescheduled to: Monday morning"
   },
   {
     "n": 4815,
@@ -79712,57 +78369,6 @@ const rawQuestionsData = [
     "def": "rescheduled to: Thursday"
   },
   {
-    "n": 4819,
-    "q": "The formal notice records the following arrangements.\n\nCOURSE NOTICE\nThe class has moved to Thursday afternoon because of a formally revised assessment timetable. The lesson still begins at five minutes past six, and enrolled students need not register again.\n\nAn enrolled student checks the revised schedule.\n\nOn which day has the class been rescheduled?",
-    "opts": [
-      "Friday morning",
-      "Saturday afternoon",
-      "Monday evening",
-      "Thursday afternoon"
-    ],
-    "correct": 3,
-    "kw": "Thursday afternoon",
-    "logic": "إشعار الكورس بيقول إن الحصة اتنقلت ليوم \"Thursday afternoon\" والميعاد زي ما هو، عشان كدا الإجابة الصح هي Thursday afternoon.",
-    "category": "Reading Comprehension",
-    "difficulty": "Hard",
-    "cat": "grammar",
-    "def": "rescheduled day: Thursday afternoon"
-  },
-  {
-    "n": 4820,
-    "q": "The organisation circulated the following service update.\n\nCOURSE NOTICE\nThe class has moved to Tuesday after the site visit because of a scheduled systems upgrade. The lesson still begins at twenty-five past two, and enrolled students need not register again.\n\nAn enrolled student checks the revised schedule.\n\nOn which day has the class been rescheduled?",
-    "opts": [
-      "Tuesday after the site visit",
-      "Sunday after the inspection",
-      "the 10th of May",
-      "the third week of June"
-    ],
-    "correct": 0,
-    "kw": "Tuesday after the site visit",
-    "logic": "إشعار الكورس بيقول إن الحصة اتنقلت ليوم \"Tuesday after the site visit\" والميعاد زي ما هو، عشان كدا الإجابة الصح هي Tuesday after the site visit.",
-    "category": "Reading Comprehension",
-    "difficulty": "Medium",
-    "cat": "grammar",
-    "def": "rescheduled day: Tuesday after the site visit"
-  },
-  {
-    "n": 4821,
-    "q": "Read the notice.\n\nCOURSE NOTICE\nThe class has moved to Friday because of a late train. The lesson still begins at six o’clock, and enrolled students need not register again.\n\nAn enrolled student checks the revised schedule.\n\nOn which day has the class been rescheduled?",
-    "opts": [
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday"
-    ],
-    "correct": 3,
-    "kw": "Friday",
-    "logic": "إشعار الكورس بيقول إن الحصة اتنقلت ليوم \"Friday\" والميعاد زي ما هو، عشان كدا الإجابة الصح هي Friday.",
-    "category": "Reading Comprehension",
-    "difficulty": "Easy",
-    "cat": "grammar",
-    "def": "rescheduled day: Friday"
-  },
-  {
     "n": 4822,
     "q": "The published notice, subject to the arrangements stated, reads as follows.\n\nCOURSE NOTICE\nThe class has moved to Sunday morning because of necessary remediation of the underlying infrastructure. The lesson still begins at five thirty-five, and enrolled students need not register again.\n\nAn enrolled student checks the revised schedule.\n\nOn which day has the class been rescheduled?",
     "opts": [
@@ -79812,209 +78418,5 @@ const rawQuestionsData = [
     "difficulty": "Easy",
     "cat": "grammar",
     "def": "rescheduled to: the 12th of June"
-  },
-  {
-    "n": 4825,
-    "q": "The formal notice records the following arrangements.\n\nHOTEL INFORMATION\nReservation for Leila Mansour at the Grand Hotel lobby: breakfast is served from five past twelve. Check-out is at a quarter to eleven; guests who need a later departure should contact reception.\n\nA guest wants to know when breakfast starts.\n\nAt what time is breakfast served?",
-    "opts": [
-      "five past twelve",
-      "half past eight",
-      "twenty-five to three",
-      "ten minutes to five"
-    ],
-    "correct": 0,
-    "kw": "five past twelve",
-    "logic": "في بيانات الحجز (Hotel Information) مكتوب إن الفطار بيتقدم بداية من \"five past twelve\"، فالإجابة الصح هي five past twelve.",
-    "category": "Reading Comprehension",
-    "difficulty": "Hard",
-    "cat": "grammar",
-    "def": "breakfast time: five past twelve"
-  },
-  {
-    "n": 4826,
-    "q": "The organisation circulated the following service update.\n\nHOTEL INFORMATION\nReservation for Dalia at the metropolitan arts foundation: breakfast is served from twenty-five past eight. Check-out is shortly after half past ten; guests who need a later departure should contact reception.\n\nA guest wants to know when breakfast starts.\n\nAt what time is breakfast served?",
-    "opts": [
-      "late in the morning",
-      "shortly before half past eight",
-      "ten past nine",
-      "twenty-five past eight"
-    ],
-    "correct": 3,
-    "kw": "twenty-five past eight",
-    "logic": "في بيانات الحجز (Hotel Information) مكتوب إن الفطار بيتقدم بداية من \"twenty-five past eight\"، فالإجابة الصح هي twenty-five past eight.",
-    "category": "Reading Comprehension",
-    "difficulty": "Medium",
-    "cat": "grammar",
-    "def": "breakfast time: twenty-five past eight"
-  },
-  {
-    "n": 4827,
-    "q": "Read the message and notice.\n\nHOTEL INFORMATION\nReservation for Maya at the central square: breakfast is served from twenty to ten. Check-out is at twenty past four; guests who need a later departure should contact reception.\n\nA guest wants to know when breakfast starts.\n\nAt what time is breakfast served?",
-    "opts": [
-      "eleven thirty",
-      "twenty to ten",
-      "ten fifteen",
-      "quarter past eight"
-    ],
-    "correct": 1,
-    "kw": "twenty to ten",
-    "logic": "في بيانات الحجز (Hotel Information) مكتوب إن الفطار بيتقدم بداية من \"twenty to ten\"، فالإجابة الصح هي twenty to ten.",
-    "category": "Reading Comprehension",
-    "difficulty": "Easy",
-    "cat": "grammar",
-    "def": "breakfast time: twenty to ten"
-  },
-  {
-    "n": 4828,
-    "q": "The formal notice records the following arrangements.\n\nHOTEL INFORMATION\nReservation for Dr Patel at the station hotel lobby: breakfast is served from no later than ten on Thursday. Check-out is at twelve ten; guests who need a later departure should contact reception.\n\nA guest wants to know when breakfast starts.\n\nAt what time is breakfast served?",
-    "opts": [
-      "no later than ten on Thursday",
-      "by the close of the reporting period",
-      "once the external assessors arrive",
-      "at the next quarterly meeting"
-    ],
-    "correct": 0,
-    "kw": "no later than ten on Thursday",
-    "logic": "في بيانات الحجز (Hotel Information) مكتوب إن الفطار بيتقدم بداية من \"no later than ten on Thursday\"، فالإجابة الصح هي no later than ten on Thursday.",
-    "category": "Reading Comprehension",
-    "difficulty": "Hard",
-    "cat": "grammar",
-    "def": "breakfast time: no later than ten on Thursday"
-  },
-  {
-    "n": 4829,
-    "q": "The following practical updates have been shared.\n\nHOTEL INFORMATION\nReservation for Amira at a volunteer organisation: breakfast is served from twenty-five past nine. Check-out is shortly after three; guests who need a later departure should contact reception.\n\nA guest wants to know when breakfast starts.\n\nAt what time is breakfast served?",
-    "opts": [
-      "just before eleven",
-      "around midday",
-      "twenty-five past nine",
-      "shortly after eight"
-    ],
-    "correct": 2,
-    "kw": "twenty-five past nine",
-    "logic": "from + وقت معناها \"من الساعة كذا\"، والنص بيقول \"breakfast is served from twenty-five past nine\". أما الـ check-out فده ميعاد مغادرة الفندق مش الفطار. فالإجابة هي twenty-five past nine.",
-    "category": "Reading Comprehension",
-    "difficulty": "Medium",
-    "cat": "grammar",
-    "def": "breakfast time: twenty-five past nine"
-  },
-  {
-    "n": 4830,
-    "q": "Read the message and notice.\n\nHOTEL INFORMATION\nReservation for Maya at the main post office: breakfast is served from twenty past four. Check-out is at ten fifteen; guests who need a later departure should contact reception.\n\nA guest wants to know when breakfast starts.\n\nAt what time is breakfast served?",
-    "opts": [
-      "ten fifteen",
-      "twenty past four",
-      "seven fifteen",
-      "half past eight"
-    ],
-    "correct": 1,
-    "kw": "twenty past four",
-    "logic": "في بيانات الحجز (Hotel Information) مكتوب إن الفطار بيتقدم بداية من \"twenty past four\"، فالإجابة الصح هي twenty past four.",
-    "category": "Reading Comprehension",
-    "difficulty": "Easy",
-    "cat": "grammar",
-    "def": "breakfast time: twenty past four"
-  },
-  {
-    "n": 4831,
-    "q": "The published notice, subject to the arrangements stated, reads as follows.\n\nHOTEL INFORMATION\nReservation for Dr Miriam Feld at the academy’s special collections department: breakfast is served from eight forty-five. Check-out is at six fifty; guests who need a later departure should contact reception.\n\nA guest wants to know when breakfast starts.\n\nAt what time is breakfast served?",
-    "opts": [
-      "ten minutes past nine",
-      "eight forty-five",
-      "a quarter to eleven",
-      "twenty-five past seven"
-    ],
-    "correct": 1,
-    "kw": "eight forty-five",
-    "logic": "في بيانات الحجز (Hotel Information) مكتوب إن الفطار بيتقدم بداية من \"eight forty-five\"، فالإجابة الصح هي eight forty-five.",
-    "category": "Reading Comprehension",
-    "difficulty": "Hard",
-    "cat": "grammar",
-    "def": "breakfast time: eight forty-five"
-  },
-  {
-    "n": 4832,
-    "q": "The following practical updates have been shared.\n\nHOTEL INFORMATION\nReservation for Fadi at the neighbourhood health centre: breakfast is served from shortly after three. Check-out is just before half past ten; guests who need a later departure should contact reception.\n\nA guest wants to know when breakfast starts.\n\nAt what time is breakfast served?",
-    "opts": [
-      "shortly after three",
-      "quarter past eight",
-      "just before half past ten",
-      "shortly after eight"
-    ],
-    "correct": 0,
-    "kw": "shortly after three",
-    "logic": "في بيانات الحجز (Hotel Information) مكتوب إن الفطار بيتقدم بداية من \"shortly after three\"، فالإجابة الصح هي shortly after three.",
-    "category": "Reading Comprehension",
-    "difficulty": "Medium",
-    "cat": "grammar",
-    "def": "breakfast time: shortly after three"
-  },
-  {
-    "n": 4833,
-    "q": "Read the notice.\n\nHOTEL INFORMATION\nReservation for Nour at the hotel lobby: breakfast is served from two o’clock. Check-out is at seven fifteen; guests who need a later departure should contact reception.\n\nA guest wants to know when breakfast starts.\n\nAt what time is breakfast served?",
-    "opts": [
-      "two o’clock",
-      "ten o’clock",
-      "eleven thirty",
-      "noon"
-    ],
-    "correct": 0,
-    "kw": "two o’clock",
-    "logic": "في بيانات الحجز (Hotel Information) مكتوب إن الفطار بيتقدم بداية من \"two o’clock\"، فالإجابة الصح هي two o’clock.",
-    "category": "Reading Comprehension",
-    "difficulty": "Easy",
-    "cat": "grammar",
-    "def": "breakfast time: two o’clock"
-  },
-  {
-    "n": 4834,
-    "q": "The published notice, subject to the arrangements stated, reads as follows.\n\nHOTEL INFORMATION\nReservation for Professor Karim El-Masri at the cross-jurisdictional arbitration forum: breakfast is served from a quarter to eight. Check-out is at a quarter to eleven; guests who need a later departure should contact reception.\n\nA guest wants to know when breakfast starts.\n\nAt what time is breakfast served?",
-    "opts": [
-      "nine twenty",
-      "eleven fifty-five",
-      "seven thirty-five",
-      "a quarter to eight"
-    ],
-    "correct": 3,
-    "kw": "a quarter to eight",
-    "logic": "في بيانات الحجز (Hotel Information) مكتوب إن الفطار بيتقدم بداية من \"a quarter to eight\"، فالإجابة الصح هي a quarter to eight.",
-    "category": "Reading Comprehension",
-    "difficulty": "Hard",
-    "cat": "grammar",
-    "def": "breakfast time: a quarter to eight"
-  },
-  {
-    "n": 4835,
-    "q": "The organisation circulated the following service update.\n\nHOTEL INFORMATION\nReservation for Christopher at the coastal conservation office: breakfast is served from just before half past four. Check-out is late in the morning; guests who need a later departure should contact reception.\n\nA guest wants to know when breakfast starts.\n\nAt what time is breakfast served?",
-    "opts": [
-      "shortly after half past ten",
-      "just before half past four",
-      "shortly before half past eight",
-      "ten past nine"
-    ],
-    "correct": 1,
-    "kw": "just before half past four",
-    "logic": "في بيانات الحجز (Hotel Information) مكتوب إن الفطار بيتقدم بداية من \"just before half past four\"، فالإجابة الصح هي just before half past four.",
-    "category": "Reading Comprehension",
-    "difficulty": "Medium",
-    "cat": "grammar",
-    "def": "breakfast time: just before half past four"
-  },
-  {
-    "n": 4836,
-    "q": "Read the notice.\n\nHOTEL INFORMATION\nReservation for Nour at the museum: breakfast is served from six o’clock. Check-out is at ten o’clock; guests who need a later departure should contact reception.\n\nA guest wants to know when breakfast starts.\n\nAt what time is breakfast served?",
-    "opts": [
-      "six o’clock",
-      "eleven thirty",
-      "noon",
-      "two o’clock"
-    ],
-    "correct": 0,
-    "kw": "six o’clock",
-    "logic": "في بيانات الحجز (Hotel Information) مكتوب إن الفطار بيتقدم بداية من \"six o’clock\"، فالإجابة الصح هي six o’clock.",
-    "category": "Reading Comprehension",
-    "difficulty": "Easy",
-    "cat": "grammar",
-    "def": "breakfast time: six o’clock"
   }
 ];
