@@ -2148,7 +2148,8 @@
         calendar: '<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/>',
         arrowL: '<path d="M19 12H5"/><path d="m12 19-7-7 7-7"/>',
         arrowR: '<path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>',
-        target: '<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>'
+        target: '<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>',
+        read: '<path d="M12 6.5C10.4 5.2 8.5 4.5 6 4.5c-1 0-1.9.1-2.8.4v13.1c.9-.3 1.8-.4 2.8-.4 2.5 0 4.4.7 6 2 1.6-1.3 3.5-2 6-2 1 0 1.9.1 2.8.4V4.9c-.9-.3-1.8-.4-2.8-.4-2.5 0-4.4.7-6 2z"/><path d="M12 6.5v13"/>'
     };
     function icon(name, size) {
         size = size || 20;
@@ -2160,7 +2161,8 @@
     { id: 'all', name: 'الكل', en: 'All', iconKey: 'library' },
     { id: 'grammar', name: 'القواعد', en: 'Grammar', iconKey: 'pencil' },
     { id: 'synonyms', name: 'المترادفات', en: 'Synonyms', iconKey: 'book' },
-    { id: 'vocabulary', name: 'المفردات', en: 'Vocabulary', iconKey: 'message' }
+    { id: 'vocabulary', name: 'المفردات', en: 'Vocabulary', iconKey: 'message' },
+    { id: 'reading', name: 'القراءة', en: 'Reading', iconKey: 'read' }
 ];
 // ========== Data Cleaning Function (extraction-artifact fixer) ==========
 function cleanAndFixQuestionsDatabase(questionsArray) {
@@ -3182,6 +3184,9 @@ self.addEventListener('fetch', e => {
     // reads item.q keeps working exactly as before.
     function renderQuestionWithHighlight(item) {
         const escaped = escapeHtml(item.q || '');
+        // لو الكلمة المفتاحية نفسها هي الاختيار الصح، مفيش تلوين ولا تعريف
+        // عليها، لأن ده بيكشف الإجابة من غير ما يطلبها.
+        if (kwLeaksAnswer(item)) return escaped;
         const candidates = (item.kw || '').split(/[,،]/).map(s => s.trim()).filter(Boolean);
         for (const term of candidates) {
             // Only try clean single/multi-word English terms - anything else (grammar
@@ -3194,7 +3199,7 @@ self.addEventListener('fetch', e => {
                 // added by add-def-field.js), make the highlighted span tappable so
                 // it can show a quick English-only tooltip - purely additive, the
                 // word still renders identically when no def is available.
-                if (item.def) {
+                if (item.def && !aidLeaksAnswer(item.def, item)) {
                     const safeDef = escapeHtml(item.def).replace(/"/g, '&quot;');
                     return escaped.replace(re,
                         '<span class="kw-highlight kw-clickable" data-def="' + safeDef + '" ' +
@@ -3213,10 +3218,48 @@ self.addEventListener('fetch', e => {
     // for "how do we pull a translation out of the Arabic explanation".
     // Grammar / Listening / Reading items don't have a "word meaning" to give, so
     // they get the rule/topic label instead - never a literal answer reveal either way.
+    // ===== Answer-leak guard =====
+    // أي تلميح أو تعريف بيطلع نفس نص الاختيار الصح = بيحرق الإجابة،
+    // فبنستبدله بتنبيه محايد بدل ما يكشف الحل. القاعدة بتتطبق على البنك كله.
+    function normalizeAidText(value) {
+        return String(value == null ? '' : value)
+            .toLowerCase()
+            .replace(/[\u064B-\u0652\u0670]/g, '')
+            .replace(/[^a-z0-9\u0600-\u06FF]+/g, ' ')
+            .trim();
+    }
+    function correctOptionText(item) {
+        if (!item || !Array.isArray(item.opts)) return '';
+        const idx = Number(item.correct);
+        if (!Number.isInteger(idx) || idx < 0 || idx >= item.opts.length) return '';
+        return String(item.opts[idx] || '');
+    }
+    function aidLeaksAnswer(text, item) {
+        const answer = normalizeAidText(correctOptionText(item));
+        const value = normalizeAidText(text);
+        if (!answer || !value) return false;
+        if (answer.length < 3) return value === answer;
+        return value === answer || value.indexOf(answer) !== -1;
+    }
+    function kwLeaksAnswer(item) {
+        return !!(item && item.kw) && aidLeaksAnswer(item.kw, item);
+    }
+    const NEUTRAL_HINT = '📖 راجع السؤال والقطعة كويس قبل ما تختار';
+
     function buildQuickHint(item) {
+        const raw = buildQuickHintRaw(item);
+        if (!aidLeaksAnswer(raw, item)) return raw;
+        // التلميح الأصلي بيحرق الإجابة: بننزل للكلمة المفتاحية لوحدها،
+        // ولو هي كمان هي الإجابة بنروح للتنبيه المحايد.
+        const kwLabel = (item.kw || '').split(/[,،]/)[0].trim();
+        if (kwLabel && !aidLeaksAnswer(kwLabel, item)) return '📚 ' + kwLabel;
+        return NEUTRAL_HINT;
+    }
+
+    function buildQuickHintRaw(item) {
         const kwLabel = (item.kw || item.category || item.cat || '').split(/[,،]/)[0].trim();
         const nonVocabCategories = ['Grammar', 'Listening / Dialog', 'Reading Comprehension'];
-        const isNonVocab = nonVocabCategories.includes(item.category) || item.cat === 'grammar';
+        const isNonVocab = nonVocabCategories.includes(item.category) || item.cat === 'grammar' || item.cat === 'reading';
 
         if (isNonVocab) {
             return kwLabel ? ('📚 ' + kwLabel) : '📌 اقرأ الشرح بالأسفل';
@@ -3889,7 +3932,8 @@ self.addEventListener('fetch', e => {
         try { item = JSON.parse(decodeURIComponent(chipEl.dataset.item || '{}')); }
         catch(e) { item = {}; }
 
-        const meaning = extractMeaning(item);
+        const rawMeaning = extractMeaning(item);
+        const meaning = (rawMeaning && !aidLeaksAnswer(rawMeaning, item)) ? rawMeaning : null;
 
         // النص الاحتياطي (fallback) بقى بيفرّق حسب تصنيف السؤال الحقيقي:
         // grammar -> "قاعدة نحوية"، أما synonyms/vocabulary فبيوريله جزء من شرح المعنى نفسه
@@ -3902,8 +3946,8 @@ self.addEventListener('fetch', e => {
             fallback = rawLogic.length > 110 ? rawLogic.slice(0, 110).trim() + '…' : (rawLogic || '📌 اقرأ الشرح بالأسفل');
         }
 
-        document.getElementById('ttEn').textContent = item.kw || item.cat || '';
-        document.getElementById('ttAr').textContent = meaning || fallback;
+        document.getElementById('ttEn').textContent = kwLeaksAnswer(item) ? (item.category || item.cat || '') : (item.kw || item.cat || '');
+        document.getElementById('ttAr').textContent = aidLeaksAnswer(fallback, item) ? NEUTRAL_HINT : (meaning || fallback);
 
         // Remove active class from previous chip
         if (_kwTooltipTarget) _kwTooltipTarget.classList.remove('active');
