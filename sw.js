@@ -1,4 +1,4 @@
-const CACHE_NAME = 'alcpt-pro-v26';
+const CACHE_NAME = 'alcpt-pro-v27';
 const ASSETS = [
   './',
   './index.html',
