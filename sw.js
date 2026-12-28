@@ -1,4 +1,4 @@
-const CACHE_NAME = 'alcpt-pro-v23';
+const CACHE_NAME = 'alcpt-pro-v24';
 const ASSETS = [
   './',
   './index.html',
@@ -66,3 +66,4 @@ self.addEventListener('fetch', (e) => {
     }).catch(() => caches.match('./index.html'))
   );
 });
+
