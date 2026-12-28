@@ -3271,6 +3271,12 @@ self.addEventListener('fetch', e => {
             return kwLabel ? ('📚 ' + kwLabel) : '📌 اقرأ الشرح بالأسفل';
         }
 
+        // لو السؤال فيه معنى عربي متخزّن للكلمة المفتاحية نفسها (kwAr)، بنعرضه هو
+        // بدل ما نستخرج معنى من الشرح - عشان الكلمة اللي بتتلوّن في نص السؤال
+        // يطلع معناها هي، مش معنى كلمة تانية الشرح بيتكلم عنها.
+        const ownMeaning = String(item.kwAr || '').trim();
+        if (ownMeaning) return kwLabel ? (kwLabel + ' = ' + ownMeaning) : ownMeaning;
+
         const meaning = typeof extractMeaning === 'function' ? extractMeaning(item) : null;
         if (meaning) return kwLabel ? (kwLabel + ' = ' + meaning) : meaning;
 
