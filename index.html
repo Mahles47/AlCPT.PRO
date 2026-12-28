@@ -783,7 +783,13 @@
             padding: 12px 14px 16px;
             box-shadow: var(--shadow);
             position: relative;
+            /* clip (not hidden): hidden makes the card a SCROLL CONTAINER, and inside
+               an RTL flex column the browser scrolled it on its own the first time the
+               💡 hint row appeared - the card jumped right and clipped its content.
+               clip rounds/clips exactly like hidden but can never scroll. hidden stays
+               first as a fallback for browsers without overflow:clip. */
             overflow: hidden;
+            overflow: clip;
             transition: var(--transition);
             display: flex;
             flex-direction: column;
