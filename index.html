@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="theme-color" content="#0f172a">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -2167,8 +2167,7 @@
     { id: 'all', name: 'الكل', en: 'All', iconKey: 'library' },
     { id: 'grammar', name: 'القواعد', en: 'Grammar', iconKey: 'pencil' },
     { id: 'synonyms', name: 'المترادفات', en: 'Synonyms', iconKey: 'book' },
-    { id: 'vocabulary', name: 'المفردات', en: 'Vocabulary', iconKey: 'message' },
-    { id: 'reading', name: 'القراءة', en: 'Reading', iconKey: 'read' }
+    { id: 'vocabulary', name: 'المفردات', en: 'Vocabulary', iconKey: 'message' }
 ];
 // ========== Data Cleaning Function (extraction-artifact fixer) ==========
 function cleanAndFixQuestionsDatabase(questionsArray) {
@@ -2238,7 +2237,16 @@ function cleanAndFixQuestionsDatabase(questionsArray) {
 
     const stats = { optsFixed: 0, correctFixed: 0, ruleNamingFixed: 0, redundantRemoved: 0, correctFixExamples: [] };
 
-    const cleaned = questionsArray.map(item => {
+    const seenN = new Set();
+    const validRows = (Array.isArray(questionsArray) ? questionsArray : []).filter(item => {
+        if (!item || !Number.isInteger(item.n) || seenN.has(item.n)) return false;
+        if (!Array.isArray(item.opts) || item.opts.length !== 4 || item.opts.some(o => typeof o !== 'string' || !o.trim())) return false;
+        if (!Number.isInteger(item.correct) || item.correct < 0 || item.correct > 3) return false;
+        if (!['vocabulary', 'synonyms', 'grammar'].includes(String(item.cat || '').toLowerCase().trim())) return false;
+        seenN.add(item.n);
+        return true;
+    });
+    const cleaned = validRows.map(item => {
         const newItem = { ...item };
 
         // 1) تنظيف الاختيارات من مخلفات الاستخراج
@@ -2257,8 +2265,8 @@ function cleanAndFixQuestionsDatabase(questionsArray) {
         if (Array.isArray(newItem.opts) && typeof newItem.correct === 'number') {
             const matchIdx = findStatedOptionIndex(newItem.logic, newItem.opts);
             if (matchIdx !== -1 && matchIdx !== newItem.correct) {
-                stats.correctFixExamples.push({ n: newItem.n, from: newItem.correct, to: matchIdx });
-                newItem.correct = matchIdx;
+                // تسجيل فقط: البنك متحقق منه سؤال سؤال، فمش بنغير الإجابة الصحيحة أبداً من الشرح
+                stats.correctFixExamples.push({ n: newItem.n, from: newItem.correct, wouldBe: matchIdx });
                 stats.correctFixed++;
             }
         }
@@ -2287,7 +2295,7 @@ function cleanAndFixQuestionsDatabase(questionsArray) {
         redundantRemoved: stats.redundantRemoved
     });
     if (stats.correctFixExamples.length) {
-        console.log('🔧 Correct-answer fixes:', stats.correctFixExamples);
+        console.warn('⚠️ الشرح بيذكر اختيار تاني (تسجيل فقط، الإجابة لم تتغير):', stats.correctFixExamples);
     }
 
     return cleaned;
@@ -2296,7 +2304,14 @@ function cleanAndFixQuestionsDatabase(questionsArray) {
 // rawQuestionsData بيتحمل دلوقتي من ملف خارجي questions.js (شوف <script src="./questions.js"> في أول الصفحة)
 
 // بنعدي المصفوفة الخام على دالة التنظيف قبل ما نستخدمها في التطبيق
-const questions = cleanAndFixQuestionsDatabase(rawQuestionsData);
+const questions = (typeof rawQuestionsData !== 'undefined' && Array.isArray(rawQuestionsData))
+    ? cleanAndFixQuestionsDatabase(rawQuestionsData)
+    : [];
+if (!questions.length) {
+    document.body.insertAdjacentHTML('afterbegin',
+        '<div style="position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;background:#0f172a;color:#fff;font-family:sans-serif;text-align:center;padding:24px;direction:rtl">' +
+        '<div><h2>ملف الأسئلة لم يُحمّل</h2><p>حصلت مشكلة في تحميل بنك الأسئلة. اتأكد من الاتصال بالإنترنت وحدّث الصفحة، ولو المشكلة فضلت موجودة امسح كاش التطبيق وحاول تاني.</p></div></div>');
+}
 
     // خريطة سريعة: من رقم السؤال الفريد n نوصل للسؤال نفسه — مستقلة عن ترتيبه في المصفوفة
     const questionsByN = {};
@@ -2351,64 +2366,6 @@ const questions = cleanAndFixQuestionsDatabase(rawQuestionsData);
     const sessionByCategory = {};
     let pendingCompletionSummary = false; // بتتحط لما آخر سؤال في القسم يتحل، عشان الملخص يظهر مع شاشة الإنجاز
 
-    // ===================== PWA MANIFEST & SW =====================
-    (function setupPWA() {
-        try {
-            const manifest = {
-                name: "ALCPT Pro Quiz",
-                short_name: "ALCPT Pro",
-                description: "تطبيق اختبارات اللغة الإنجليزية ALCPT/ECL المتقدم",
-                start_url: ".",
-                display: "standalone",
-                background_color: "#0f172a",
-                theme_color: "#0f172a",
-                orientation: "portrait",
-                icons: [
-                    {
-                        src: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect fill='%23f59e0b' rx='40' width='192' height='192'/%3E%3Ctext x='96' y='120' font-size='80' text-anchor='middle' fill='%230f172a'%3E🎯%3C/text%3E%3C/svg%3E",
-                        sizes: "192x192",
-                        type: "image/svg+xml"
-                    },
-                    {
-                        src: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect fill='%23f59e0b' rx='100' width='512' height='512'/%3E%3Ctext x='256' y='320' font-size='220' text-anchor='middle' fill='%230f172a'%3E🎯%3C/text%3E%3C/svg%3E",
-                        sizes: "512x512",
-                        type: "image/svg+xml"
-                    }
-                ]
-            };
-            const manifestBlob = new Blob([JSON.stringify(manifest)], {type: 'application/json'});
-            const manifestURL = URL.createObjectURL(manifestBlob);
-            const manifestLink = document.getElementById('manifest-link');
-            if (manifestLink) manifestLink.href = manifestURL;
-
-            // ملحوظة: الـ Service Worker هنا بيتعامل مع Cache API بس (ملفات التطبيق)
-            // وملوش أي علاقة بالـ localStorage، فالستريك (ecl_user_streak / ecl_last_activity_date)
-            // هيفضل زي ما هو حتى لو اتعمل تحديث جديد ورفع على GitHub.
-            const swCode = `self.addEventListener('install', e => self.skipWaiting());
-self.addEventListener('activate', e => self.clients.claim());
-self.addEventListener('fetch', e => {
-    e.respondWith(
-        caches.match(e.request).then(r => {
-            return r || fetch(e.request).then(response => {
-                return caches.open('alcpt-v1').then(cache => {
-                    cache.put(e.request, response.clone());
-                    return response;
-                });
-            });
-        }).catch(() => caches.match(e.request))
-    );
-});`;
-
-            if ('serviceWorker' in navigator) {
-                const swBlob = new Blob([swCode], {type: 'application/javascript'});
-                const swURL = URL.createObjectURL(swBlob);
-                navigator.serviceWorker.register(swURL).catch(() => {});
-            }
-        } catch(e) {
-            console.warn('PWA setup skipped:', e.message);
-        }
-    })();
-
     // ===================== HIGHLIGHT TOGGLE =====================
     // يتحكم في تظليل الكلمة المفتاحية داخل نص السؤال فقط. زرار 💡 مالوش علاقة بيه.
     const HL_KEY = 'alcpt_highlight';
@@ -2449,6 +2406,8 @@ self.addEventListener('fetch', e => {
 
     // ===================== LOCAL STORAGE =====================
     function saveProgress() {
+        if (correctCount < 0) correctCount = 0;
+        if (wrongCount < 0) wrongCount = 0;
         const data = {
             answered,
             correctCount,
@@ -2457,7 +2416,7 @@ self.addEventListener('fetch', e => {
             currentIndex,
             timestamp: Date.now()
         };
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(data)); } catch (e) {}
     }
 
     function loadProgress() {
@@ -2477,9 +2436,15 @@ self.addEventListener('fetch', e => {
                 });
                 answered = clean;
             }
-            if (typeof data.correctCount === 'number' && data.correctCount >= 0) correctCount = data.correctCount;
-            if (typeof data.wrongCount === 'number' && data.wrongCount >= 0) wrongCount = data.wrongCount;
-            if (data.currentCategory) currentCategory = data.currentCategory;
+            // العدادات تتحسب من الإجابات المحفوظة نفسها عشان متنحرفش مع تحديث البنك
+            correctCount = 0; wrongCount = 0;
+            Object.keys(answered).forEach(k => {
+                const item = questionsByN[k];
+                if (!item) return;
+                if (answered[k] === item.correct) correctCount++; else wrongCount++;
+            });
+            if (data.currentCategory && categories.some(c => c.id === data.currentCategory)) currentCategory = data.currentCategory;
+            else currentCategory = 'all';
             if (typeof data.currentIndex === 'number' && data.currentIndex >= 0) currentIndex = data.currentIndex;
         } catch(e) {
             // Corrupted data — clear it
@@ -2685,7 +2650,7 @@ self.addEventListener('fetch', e => {
                     correctCount = typeof data.correctCount === 'number' ? data.correctCount : 0;
                     wrongCount   = typeof data.wrongCount   === 'number' ? data.wrongCount   : 0;
                     currentIndex = typeof data.currentIndex === 'number' ? data.currentIndex : 0;
-                    if (data.currentCategory) currentCategory = data.currentCategory;
+                    currentCategory = (data.currentCategory && categories.some(c => c.id === data.currentCategory)) ? data.currentCategory : 'all';
                     saveProgress();
                     restored.push('التقدم: ' + restoredCount + ' سؤال ✅');
                 }
@@ -3730,7 +3695,7 @@ self.addEventListener('fetch', e => {
             n: typeof e.n === 'number' ? e.n : (e.question && e.question.n),
             remainingCount: (typeof e.remainingCount === 'number' && e.remainingCount > 0) ? e.remainingCount : REVIEW_MASTERY_COUNT
         })).filter(e => e.n !== undefined && questionsByN[e.n] !== undefined);
-        localStorage.setItem(MISTAKES_KEY, JSON.stringify(normalized));
+        try { localStorage.setItem(MISTAKES_KEY, JSON.stringify(normalized)); } catch (e) {}
         updateMistakesHudPulse(normalized.length);
     }
 
@@ -4110,6 +4075,9 @@ self.addEventListener('fetch', e => {
 
     function resetCategoryProgress() {
         const filtered = getFiltered();
+        const catObj = categories.find(c => c.id === currentCategory);
+        const answeredInCat = filtered.filter(item => answered[item.n] !== undefined).length;
+        if (!confirm('هل تريد مسح تقدم قسم «' + (catObj ? catObj.name : currentCategory) + '»؟ سيتم مسح ' + answeredInCat + ' إجابة وأخطاء القسم من قائمة المراجعة.')) return;
         let changed = false;
         const nsInCategory = new Set(filtered.map(item => item.n));
         filtered.forEach(item => {

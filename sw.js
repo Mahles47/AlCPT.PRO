@@ -1,4 +1,4 @@
-const CACHE_NAME = 'alcpt-pro-v33';
+const CACHE_NAME = 'alcpt-pro-v34';
 const ASSETS = [
   './',
   './index.html',
@@ -39,10 +39,26 @@ self.addEventListener('fetch', (e) => {
   if (e.request.mode === 'navigate') {
     e.respondWith(
       fetch(e.request).then((networkResponse) => {
-        const copy = networkResponse.clone();
-        caches.open(CACHE_NAME).then((cache) => cache.put('./index.html', copy));
+        if (networkResponse && networkResponse.ok) {
+          const copy = networkResponse.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put('./index.html', copy));
+        }
         return networkResponse;
       }).catch(() => caches.match('./index.html'))
+    );
+    return;
+  }
+
+  // ملف الأسئلة: الشبكة أولاً عشان أي بنك جديد يوصل فوراً، والكاش احتياطي أوفلاين
+  if (new URL(e.request.url).pathname.endsWith('/questions.js')) {
+    e.respondWith(
+      fetch(e.request).then((networkResponse) => {
+        if (networkResponse && networkResponse.ok) {
+          const copy = networkResponse.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(e.request, copy));
+        }
+        return networkResponse;
+      }).catch(() => caches.match(e.request))
     );
     return;
   }
@@ -63,7 +79,7 @@ self.addEventListener('fetch', (e) => {
         });
         return networkResponse;
       });
-    }).catch(() => caches.match('./index.html'))
+    }).catch(() => caches.match(e.request))
   );
 });
 
