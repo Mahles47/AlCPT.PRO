@@ -2083,7 +2083,12 @@ body[data-theme="dark"] .option-btn:disabled:not(.correct):not(.wrong){opacity:.
 .chart-container{background:var(--bg);backdrop-filter:none;-webkit-backdrop-filter:none;border:0;border-radius:24px;box-shadow:var(--raise);}
 .chart-title{color:var(--text-secondary);}
 .chart-note{color:var(--text-secondary);}
+/* the bar groups are taller than the wrapper's fixed 140px, so they used to
+   overflow upward and print the card title behind the bars */
+.bars-wrapper{height:auto;align-items:flex-end;}
 .bar-track{background:var(--bg);box-shadow:var(--inset-sm);}
+/* a real value is never an invisible 1px sliver; zero stays at zero */
+.bar-fill.has-value{min-height:6px;}
 .bar-fill.correct{background:linear-gradient(180deg,var(--success),var(--success));}
 .bar-fill.wrong{background:linear-gradient(180deg,var(--danger),var(--danger));}
 .bar-fill.remaining{background:linear-gradient(180deg,rgba(146,161,184,.55),rgba(146,161,184,.35));}
@@ -3768,9 +3773,14 @@ if (!questions.length) {
 
         // Bars
         const maxBar = Math.max(catCorrect, catWrong, catRemaining, 1);
-        document.getElementById('barCorrect').style.height = (catCorrect / maxBar * 100) + '%';
-        document.getElementById('barWrong').style.height = (catWrong / maxBar * 100) + '%';
-        document.getElementById('barRemaining').style.height = (catRemaining / maxBar * 100) + '%';
+        const setBar = (id, val) => {
+            const el = document.getElementById(id);
+            el.style.height = (val / maxBar * 100) + '%';
+            el.classList.toggle('has-value', val > 0);
+        };
+        setBar('barCorrect', catCorrect);
+        setBar('barWrong', catWrong);
+        setBar('barRemaining', catRemaining);
 
         document.getElementById('barCorrectVal').textContent = catCorrect;
         document.getElementById('barWrongVal').textContent = catWrong;
