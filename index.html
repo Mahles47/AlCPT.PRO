@@ -3841,7 +3841,8 @@ if (!questions.length) {
             '</div>';
         }).join('');
         if (note) {
-            note.style.display = 'block';
+            // بس لما الأسبوع فاضي — لو فيه بيانات السطر ده مش بيضيف حاجة
+            note.style.display = hasAny ? 'none' : 'block';
             note.textContent = 'الرسم بيبدأ يسجل من التحديث ده. الأخضر صح والأحمر غلط.';
         }
     }
